@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NIGEHBAN live list</title>
+<style>:root{color-scheme:dark light}body{margin:0;font:14px/1.45 Inter,system-ui,sans-serif;background:#08100d;color:#e9f0eb}body.light{background:#fff;color:#16201b}header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid #20332a}header a{color:#e9b949;text-decoration:none;font-weight:700;letter-spacing:1px}small{color:#93a89d}.light small{color:#5b6b63}.light header{border-color:#dbe3de}.light header a{color:#1f8f63}ul{list-style:none;margin:0;padding:0}li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:10px 16px;border-bottom:1px solid #16251e}.light li{border-color:#e6ece8}b.s{font:600 17px ui-monospace,monospace;text-align:right}li b{font-weight:600}p{padding:16px;margin:0}</style></head>
+<body><header><a href="/" target="_blank" rel="noopener">NIGEHBAN</a><small id="t">loading</small></header><ul id="l"></ul>
+<script type="module">
+const q = new URLSearchParams(location.search), n = k => q.get(k) == null ? null : Number(q.get(k)); if (q.get('theme') === 'light') document.body.classList.add('light');
+const col = s => s >= 75 ? '#ff5a52' : s >= 50 ? '#ff9d5c' : s >= 25 ? '#e0b04a' : '#7fa392';
+async function load() {
+  const u = new URL('/api/incidents.geojson', location.origin); for (const k of ['lat', 'lon', 'km', 'min']) if (n(k) != null && Number.isFinite(n(k))) u.searchParams.set(k, n(k));
+  try { const d = await (await fetch(u)).json(), l = document.getElementById('l'); l.replaceChildren(...d.features.slice(0, n('max') || 12).map(f => { const li = document.createElement('li'), s = document.createElement('b'), x = document.createElement('div'), t = document.createElement('b'), m = document.createElement('small'); s.className = 's'; s.textContent = f.properties.severity; s.style.color = col(f.properties.severity); t.textContent = f.properties.title; m.textContent = f.properties.summary; x.append(t, document.createElement('br'), m); li.append(s, x); return li; })); if (!d.features.length) { const p = document.createElement('p'); p.textContent = 'No active incident in this area.'; l.replaceChildren(p); } document.getElementById('t').textContent = 'updated ' + new Date(d.generated).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); } catch { document.getElementById('t').textContent = 'not reachable'; }
+}
+load(); setInterval(load, 120000);
+</script></body></html>

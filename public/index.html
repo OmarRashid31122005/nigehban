@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NIGEHBAN — Global Live Monitor</title>
+<meta name="description" content="Open-source global situational awareness dashboard: earthquakes, disasters, aircraft, satellites, ships, submarine cables, weather, cyber threats, markets and world news on a live 2D map and 3D globe.">
+<meta name="theme-color" content="#04070c">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="splash">
+  <!-- Shaheen (Iqbal's falcon) -->
+  <svg class="sp-shaheen" viewBox="-30 -24 300 174" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="sh-g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe49a"/><stop offset="0.5" stop-color="#eeba54"/><stop offset="1" stop-color="#cf9226"/>
+      </linearGradient>
+      <radialGradient id="sh-glow" cx="50%" cy="48%" r="55%">
+        <stop offset="0" stop-color="#e9b949" stop-opacity=".22"/><stop offset="1" stop-color="#e9b949" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="120" cy="63" rx="150" ry="95" fill="url(#sh-glow)"/>
+    <path d="M239.6,24.2 L215.8,21.0 L238.0,9.5 L216.2,15.8 L229.7,5.5 L230.9,0.0 L208.7,15.8 L198.8,17.4 L215.8,5.5 L171.9,23.8 L141.8,47.9 L122.0,53.5 L108.5,49.9 L76.8,20.2 L42.0,4.4 L53.1,13.1 L10.3,1.2 L24.6,9.5 L0.0,7.1 L17.0,13.1 L2.8,15.4 L21.8,17.4 L14.3,19.8 L40.0,27.3 L90.7,69.7 L110.5,75.2 L110.9,85.9 L81.6,94.3 L93.5,95.8 L87.9,100.2 L100.6,99.4 L115.6,106.9 L119.2,117.2 L114.5,125.5 L124.4,119.6 L132.3,122.4 L129.1,118.8 L133.5,112.5 L141.0,113.7 L135.4,109.7 L138.2,99.8 L143.8,101.0 L161.6,89.9 L139.4,83.2 L140.2,74.5 L190.5,40.4 L220.6,38.0 L216.2,32.5 L234.5,33.3 L218.2,26.9 Z" fill="url(#sh-g)" stroke="#fff0c8" stroke-width="0.6" stroke-opacity="0.35"/>
+  </svg>
+
+  <div class="sp-emblem">
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="sp-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#13a05a" stop-opacity=".40"/>
+          <stop offset="0.6" stop-color="#0b7a3b" stop-opacity=".10"/>
+          <stop offset="1" stop-color="#0b7a3b" stop-opacity="0"/>
+        </radialGradient>
+        <mask id="sp-cres">
+          <rect width="400" height="400" fill="#fff"/>
+          <circle cx="213" cy="193" r="34" fill="#000"/>
+        </mask>
+      </defs>
+      <circle cx="200" cy="200" r="150" fill="url(#sp-glow)"/>
+      <circle cx="200" cy="200" r="150" fill="none" stroke="#0b7a3b" stroke-width="2" opacity=".65"/>
+      <circle cx="200" cy="200" r="150" fill="none" stroke="#e9b949" stroke-width="5" stroke-dasharray="1.6 11.15" opacity=".5"/>
+      <circle cx="200" cy="200" r="139" fill="none" stroke="#13a05a" stroke-width="1" opacity=".35"/>
+      <g class="sp-spin">
+        <g stroke="#e9b949" stroke-width="1" opacity=".3">
+          <line x1="200" y1="156" x2="200" y2="66"/><line x1="231" y1="169" x2="295" y2="105"/>
+          <line x1="244" y1="200" x2="334" y2="200"/><line x1="231" y1="231" x2="295" y2="295"/>
+          <line x1="200" y1="244" x2="200" y2="334"/><line x1="169" y1="231" x2="105" y2="295"/>
+          <line x1="156" y1="200" x2="66" y2="200"/><line x1="169" y1="169" x2="105" y2="105"/>
+        </g>
+        <rect x="133" y="133" width="134" height="134" fill="none" stroke="#e9b949" stroke-width="2" opacity=".85"/>
+        <rect x="133" y="133" width="134" height="134" fill="none" stroke="#e9b949" stroke-width="2" opacity=".85" transform="rotate(45 200 200)"/>
+        <circle cx="200" cy="200" r="95" fill="none" stroke="#0b7a3b" stroke-width="1.2" opacity=".55"/>
+      </g>
+      <g class="sp-spin-rev">
+        <polygon points="285,235 235,285 165,285 115,235 115,165 165,115 235,115 285,165" fill="none" stroke="#19e3b1" stroke-width="1.4" opacity=".6"/>
+      </g>
+      <circle cx="197" cy="202" r="40" fill="#13a05a" mask="url(#sp-cres)"/>
+      <polygon class="sp-pulse" points="238,168 240.9,175.9 249.4,176.3 242.8,181.6 245.1,189.7 238,185 230.9,189.7 233.2,181.6 226.6,176.3 235,175.9" fill="#f4cf6b"/>
+    </svg>
+  </div>
+  <div class="sp-word">
+    <span class="ur">نگہبان</span>
+    <b>NIGEHBAN</b>
+    <span class="motto">اتحاد &middot; ایمان &middot; تنظیم</span>
+    <span class="motto-en">Unity &middot; Faith &middot; Discipline</span>
+    <span class="tag" id="splashMsg">Establishing live feeds…</span>
+  </div>
+</div>
+
+<div id="map"></div>
+<div id="hoverTip" hidden></div>
+<div id="loadbar"></div>
+<div id="globe" hidden></div>
+
+<header id="top">
+  <div id="brand" title="NIGEHBAN — نگہبان">
+    <svg class="mk" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="#e9b949" stroke-width="2.4" stroke-dasharray="1 3.2" opacity=".6"/>
+      <rect x="9.5" y="9.5" width="21" height="21" fill="none" stroke="#e9b949" stroke-width="1.5"/>
+      <rect x="9.5" y="9.5" width="21" height="21" fill="none" stroke="#e9b949" stroke-width="1.5" transform="rotate(45 20 20)"/>
+      <path d="M23 13.5a6.8 6.8 0 1 0 0 13 5.4 5.4 0 1 1 0-13Z" fill="#13a05a"/>
+      <circle cx="26.5" cy="16" r="1.8" fill="#f4cf6b"/>
+    </svg>
+    <i id="liveDot"></i>
+    <span class="nm">NIGEHBAN</span><span class="ur">نگہبان</span>
+  </div>
+</header>
+
+<button id="sideTab" title="Show / hide layers (P)" aria-label="Show or hide layers panel">‹</button>
+
+<!-- Map controls (foldable right panel) -->
+<button id="rsideTab" title="Map controls" aria-label="Map controls">‹</button>
+<aside id="rside">
+  <h4>Search</h4>
+  <form id="searchF" role="search" autocomplete="off">
+    <input id="search" type="search" placeholder="Place, flight, ship, satellite…" aria-label="Search">
+    <div id="searchRes" hidden></div>
+  </form>
+  <h4>View</h4>
+  <button class="btn wide" id="b3d" title="2D / 3D (G)">Switch to 3D globe</button>
+  <label class="lay"><input type="checkbox" id="spin" checked><span class="nm">Auto-rotate globe<small>slow spin when zoomed out (3D)</small></span></label>
+  <label class="lay"><input type="checkbox" id="celest" checked><span class="nm">Sun, Moon &amp; planets<small>real sky positions (3D)</small></span></label>
+  <h4>Basemap</h4>
+  <select class="btn wide" id="baseSel" title="Basemap (S)">
+    <option value="dark">Dark (data focus)</option>
+    <option value="hybrid">Hybrid — satellite + roads + names</option>
+    <option value="sat">Satellite (imagery only)</option>
+    <option value="streets">Streets (detailed roads)</option>
+    <option value="terrain">Terrain</option>
+  </select>
+  <button class="btn wide" id="bReplay">Replay the last 7 days</button>
+  <h4>Share this view</h4>
+  <button class="btn wide" id="bShare">Copy link to this view</button>
+  <div class="note">The copied link opens the exact same map, zoom level and active layers you see right now.</div>
+  <h4>Help</h4>
+  <button class="btn wide" id="bHelp">Keyboard shortcuts</button>
+</aside>
+<aside id="side">
+  <div id="sheetHandle" title="Show / hide panel"><i></i></div>
+  <div id="sideGrip" title="Drag to resize"></div>
+  <nav id="tabs" aria-label="Sections">
+    <button data-g="now" class="on">Now</button><button data-g="solve">Solve</button><button data-g="places">My places</button><button data-g="layers">Map</button><button data-g="intel">Intel</button><button data-g="lab">Lab</button><button data-g="tools">Tools</button>
+  </nav>
+  <nav id="subtabs" class="chips" hidden></nav>
+
+  <section class="pane on" id="p-now">
+    <div class="chips" id="nowF"></div>
+    <div id="nowList"><div class="empty">Reading the feeds…</div></div>
+    <details id="nowHealth"><summary>Checking sources</summary></details>
+    <button class="btn wide" id="nowRep">Make a situation report</button>
+  </section>
+
+  <section class="pane" id="p-solve">
+    <p class="lead">What do you need to know? <b id="svN"></b> tools, each with its proof and its limits.</p>
+    <form id="svF" role="search"><input class="txt" id="svQ" type="search" placeholder="Try: scam, solar, irrigation, tide, motorway fog" aria-label="Find a tool" autocomplete="off"></form>
+    <div class="chips" id="svG"></div>
+    <div id="svList"><div class="empty">Loading the tools…</div></div>
+  </section>
+
+  <section class="pane" id="p-places">
+    <p class="lead" id="plEmpty">Save your home, your family's cities or your office. NIGEHBAN checks each one for earthquakes, disasters, heat, rain, wind, air, rivers and GPS.</p>
+    <div id="plList"></div>
+    <form id="plAdd"><div class="row"><input class="txt" id="plQ" placeholder="City or address" aria-label="City or address"><input class="txt" id="plN" placeholder="Name, e.g. Home" aria-label="Name for this place"></div>
+    <div class="chips"><button class="chip go">Save place</button><button type="button" class="chip" id="plHere">Use map centre</button><button type="button" class="chip" id="plGps">Use my location</button></div></form>
+    <h4>Alerts</h4><div id="ruList"></div>
+    <h4>Alerts on your phone</h4>
+    <div id="phone"><ol class="steps"><li>Install the free <b>ntfy</b> app (Android or iPhone).</li><li>Make a private channel name here, then subscribe to the same name in the app.</li></ol>
+    <form id="topicF" class="row"><input class="txt mono" id="topic" placeholder="channel name" aria-label="ntfy channel name" autocomplete="off"><button type="button" class="btn" id="topicNew">Make one</button><button class="btn">Save and test</button></form>
+    <div class="note">Alerts arrive even when this page is closed, as long as the NIGEHBAN server is running. Anyone who knows the channel name can read it, so keep it private.</div></div>
+    <div class="note" id="phoneNo">Phone alerts are set up on the computer that runs NIGEHBAN.</div>
+  </section>
+
+  <section class="pane" id="p-lab">
+    <p class="lead">Forecasts are easy to make and rarely checked. Here NIGEHBAN keeps its own score.</p>
+    <h4>How good are the algorithms?</h4><div id="lbScore"></div>
+    <h4>Live forecasts, graded</h4><div id="lbLed"></div>
+    <h4>Tested on 758 unseen earthquakes, 2017 to 2023</h4><div id="lbTest"></div>
+    <h4>Test it yourself, 2024 to today</h4><button class="btn wide" id="lbRun">Run the test on this computer</button><div id="lbBack"></div>
+    <h4>What if an earthquake hits?</h4>
+    <form id="lbSc"><div class="row"><input class="txt" id="scP" placeholder="Place (empty = map centre)" aria-label="Place"></div><div class="row"><label class="fl">Magnitude<input class="txt" id="scM" type="number" min="4" max="9.5" step="0.1" value="7"></label><label class="fl">Depth, km<input class="txt" id="scD" type="number" min="1" max="700" value="10"></label><button class="btn end">Show</button></div></form>
+    <h4>Earthquake statistics of a region</h4>
+    <form id="lbReg"><div class="row"><input class="txt" id="lbP" placeholder="Place (empty = map centre)" aria-label="Place"></div><div class="row"><label class="fl">Radius, km<input class="txt" id="lbR" type="number" min="20" max="1500" value="300"></label><label class="fl">Years<input class="txt" id="lbY" type="number" min="1" max="50" value="10"></label><button class="btn end">Analyse</button></div></form><div id="lbOut"></div>
+    <h4>Export recorded data (CSV)</h4><div class="chips" id="lbExp"><button class="chip" data-x="ledger">Forecasts</button><button class="chip" data-x="sea">Silent ships</button><button class="chip" data-x="gps">GPS accuracy</button><button class="chip" data-x="history">Incident history</button></div>
+  </section>
+
+  <section class="pane" id="p-layers"><div id="layerList"></div></section>
+
+  <section class="pane" id="p-alerts">
+    <h4>Disaster alerts (GDACS)</h4><div id="alGdacs" class="list"></div>
+    <h4>Earthquakes M4+ · 24h</h4><div id="alQuakes" class="list"></div>
+    <h4>Open natural events (NASA EONET)</h4><div id="alEonet" class="list"></div>
+  </section>
+
+  <section class="pane" id="p-news">
+    <form class="row" id="newsF"><input class="txt" id="newsQ" value="earthquake OR flood OR cyclone OR attack OR protest OR explosion" aria-label="News search"><button class="btn">Go</button></form>
+    <div class="chips" id="newsSpan"></div>
+    <div class="note">GDELT · English sources · map pins are placed by the country named in the headline (approximate).</div>
+    <div id="newsList" class="list"></div>
+  </section>
+
+  <section class="pane" id="p-cyber">
+    <h4>Active botnet C2 servers (abuse.ch Feodo Tracker)</h4><div id="cyC2" class="list"></div>
+    <h4>Newest known-exploited vulnerabilities (CISA KEV)</h4><div id="cyKev" class="list"></div>
+  </section>
+
+  <section class="pane" id="p-markets">
+    <h4>Indices & commodities</h4><div id="mkIdx" class="grid2"></div>
+    <h4>Crypto (24h)</h4><div id="mkCrypto" class="grid2"></div>
+    <h4>Forex (1 USD =)</h4><div id="mkFx" class="grid2"></div>
+    <div class="note" id="mkNote"></div>
+  </section>
+
+  <section class="pane" id="p-space">
+    <h4>Space weather (NOAA)</h4><div id="spWx"></div>
+    <h4>People in space now</h4><div id="spPeople" class="list"></div>
+    <h4>Upcoming launches</h4><div id="spLaunch" class="list"></div>
+  </section>
+
+  <section class="pane" id="p-recon">
+    <form class="row" id="reconF"><input class="txt" id="reconQ" placeholder="domain or IP, e.g. neduet.edu.pk" aria-label="Recon target"><button class="btn">Run</button></form>
+    <div class="chips" id="reconTools"></div>
+    <div class="note">Passive lookups only, public hosts only, 20 per minute.</div>
+    <div id="reconOut"></div>
+  </section>
+
+  <section class="pane" id="p-tools">
+    <h4>Measure & draw</h4>
+    <div class="chips">
+      <button class="chip" id="tMeasure">Measure distance</button>
+      <button class="chip" id="tPin">Drop pin</button>
+      <button class="chip" id="tClear">Clear drawings</button>
+      <button class="chip" id="tExport">Copy GeoJSON</button>
+    </div>
+    <div class="note" id="toolNote">Pick a tool, then click the map. Double-click or press Esc to finish a line.</div>
+    <h4>Weather at a point</h4>
+    <div class="note">Right-click (or long-press) anywhere on the 2D map.</div>
+    <div id="wxOut"></div>
+    <h4>Bookmarks</h4>
+    <div class="row"><input class="txt" id="bmName" placeholder="Name this view"><button class="btn" id="bmAdd">Save</button></div>
+    <div id="bmList" class="list"></div>
+  </section>
+
+  <section class="pane" id="p-tv">
+    <div class="chips" id="tvChips"></div>
+    <div class="tvwrap"><iframe id="tvFrame" title="Live TV" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe></div>
+    <div class="note">Each channel's own official YouTube live stream.</div>
+  </section>
+
+  <section class="pane" id="p-setup">
+    <h4>Assistant</h4><div id="aiState" class="note"></div>
+    <form id="aiF" class="row" autocomplete="off"><select class="btn" id="aiK" aria-label="AI service"><option value="GEMINI_API_KEY">Google Gemini</option><option value="GROQ_API_KEY">Groq</option></select><input class="txt" id="aiV" type="password" placeholder="Paste free API key" aria-label="API key"><button class="btn">Save</button></form>
+    <div class="note" id="aiHow">Commands work without any key. A free key adds open conversation: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">get a Gemini key ↗</a> or <a href="https://console.groq.com/keys" target="_blank" rel="noopener">a Groq key ↗</a>. The key stays in the .env file on this computer. Questions you ask are then sent to that service.</div>
+    <label class="lay"><input type="checkbox" id="speakAll"><span class="nm">Read every reply aloud<small>spoken questions always get a spoken reply</small></span></label>
+    <h4>Server features</h4><div id="cfg"></div>
+    <h4>Notifications</h4>
+    <label class="lay"><input type="checkbox" id="notif"><span class="nm">Alert me for M6+ quakes and GDACS red alerts</span></label>
+    <h4>3D globe surface</h4>
+    <div class="chips" id="globeSkin"></div>
+    <h4>Data sources</h4>
+    <div class="note">USGS · GDACS · NASA EONET / FIRMS · adsb.lol · airplanes.live · OpenSky · CelesTrak · Open Waters AIS · TeleGeography · RainViewer · Open-Meteo · GDELT · abuse.ch · CISA · CoinGecko · ExchangeRate-API · Yahoo Finance · NOAA SWPC · Launch Library 2 · Open Notify · Digitraffic / Fintraffic (CC BY 4.0) · OpenSanctions (non-commercial) · GeoNames (CC BY 4.0) · Natural Earth · GeoNuclearData (ODbL) · WRI Global Power Plant Database (CC BY 4.0) · Photon / Nominatim · rdap.org · ip-api · Esri · Copernicus ERA5, GloFAS, CAMS and Sentinel-2 · Element 84 Earth Search · NASA EOSDIS GIBS · NOAA IBTrACS and NCEI tsunami records · Smithsonian Global Volcanism Program · GPWv4 (CC BY 4.0) · Neaps tide database, TICON-4 (CC BY 4.0) · aviationweather.gov · OSRM · IODA, Georgia Tech · GOV.UK (OGL) · Government of Canada · WHO · Phishing.Database · Global Fishing Watch labels (CC BY 4.0).</div>
+    <div class="note">This product includes software produced by UChicago Argonne, LLC under Contract No. DE-AC02-06CH11357 with the Department of Energy. All licences: docs/NOTICES.md.</div>
+    <div class="note">NIGEHBAN v3.0 · MIT License · open source.</div>
+  </section>
+</aside>
+
+<div id="inspector" hidden><button class="x" id="inspX" aria-label="Close">×</button><div id="inspBody"></div></div>
+<section id="detail" hidden aria-label="Details"><button class="x" id="dtX" aria-label="Close">×</button><div id="dtBody"></div></section>
+<div id="replay" hidden><button class="btn" id="rpP">Play</button><input type="range" id="rpR" min="0" max="1000" value="0" aria-label="Time"><span class="mono" id="rpT"></span><small id="rpN"></small><button class="btn" id="rpX">Live</button></div>
+<section id="dock" aria-label="Assistant">
+  <div id="dockLog" aria-live="polite"></div>
+  <div id="dockTips" hidden></div>
+  <form id="dockF"><button type="button" id="dockMic" title="Speak" aria-label="Speak"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg></button><button type="button" id="dockLang"></button>
+  <input id="dockQ" placeholder="Ask NIGEHBAN anything, or give a command" aria-label="Ask NIGEHBAN" autocomplete="off" maxlength="600"><button type="button" id="dockNew" title="New conversation" aria-label="New conversation">New</button><button type="button" id="dockX" hidden aria-label="Close assistant">×</button><button id="dockGo" aria-label="Send">Ask</button></form>
+</section>
+<div id="toasts"></div>
+
+<footer id="bot">
+  <div class="botleft">
+    <span class="mono" id="cur">—</span>
+    <span class="mono hide-s" id="zm"></span>
+    <span class="mono hide-s" id="fps" title="Frames per second"></span>
+  </div>
+  <div id="ticker"><span id="tick">Loading live feeds…</span></div>
+  <div class="botstats">
+    <span class="stat hide-s">Layers <b id="nLay">0</b></span>
+    <span class="stat">Entities <b id="nEnt">0</b></span>
+    <span class="stat" id="net"><b class="ok">ONLINE</b></span>
+    <span class="stat mono">UTC <b id="utc">--:--:--</b></span>
+    <span class="stat mono hide-s">LOCAL <b id="loc">--:--</b></span>
+  </div>
+</footer>
+
+<div id="help" hidden><div class="card">
+  <h3>Keyboard shortcuts</h3>
+  <p><kbd>A</kbd> assistant · <kbd>V</kbd> voice · <kbd>?</kbd> help · <kbd>/</kbd> search · <kbd>G</kbd> 2D / 3D · <kbd>S</kbd> next basemap · <kbd>P</kbd> panel · <kbd>F</kbd> fullscreen · <kbd>R</kbd> reset view · <kbd>Esc</kbd> close / finish</p>
+  <p class="note">Aircraft (nearby) load within about 460 km of the map centre: zoom into a region for full detail. Use "Aircraft (global)" for the whole planet. Right-click the map for local weather. The address bar always holds a shareable link to the current view and layers.</p>
+  <button class="btn" id="helpX">Close</button>
+</div></div>
+
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/vendor/satellite.min.js"></script>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
