@@ -1,0 +1,22 @@
+# One-click deploy on Render's free plan: Dashboard -> New -> Blueprint -> pick this repo.
+services:
+  - type: web
+    name: nigehban
+    runtime: node
+    plan: free
+    buildCommand: echo "no build step"
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: CONTACT_EMAIL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FIRMS_MAP_KEY
+        sync: false
+      - key: OPENSKY_CLIENT_ID
+        sync: false
+      - key: OPENSKY_CLIENT_SECRET
+        sync: false
