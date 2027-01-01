@@ -1,0 +1,159 @@
+yar lahore ka mosam kesa hai aj|weather|Lahore
+islmabad me barish hogi kya kal|weather|Islamabad
+peshwar me kitni thand pr rhi hai|weather|Peshawar
+do i need a jacket in quetta tonight|weather|Quetta
+karachi temprature|weather|Karachi
+کل ملتان میں دھوپ نکلے گی|weather|Multan
+kya kal murree me baraf giregi|weather|Murree
+is it snowing in Murree|weather|Murree
+is the air in lahore bad today|air|Lahore
+lahore me smog kitna hai|air|Lahore
+can my kids play outside in faisalabad with this pollution|air|Faisalabad
+کراچی کی ہوا کتنی گندی ہے|air|Karachi
+karchi me saans lena theek hai aj|air|Karachi
+abi koi zalzla aya hai|quakes|
+kya abhi zameen hili thi|quakes|
+did you feel that earthquake in islamabad|quakes|Islamabad
+any quakes around chitral this week|quakes|Chitral
+sab se bara zalzala konsa tha is hafte|quakes|
+strongest tremor today|quakes|
+بلوچستان میں زلزلے دکھاؤ|quakes|
+gilgit ke qareeb zalzaly|quakes|Gilgit
+if a 7.8 struck Karachi how bad would it be|scenario|Karachi
+farz karo islamabad me 7 ka zalzla a jaye|scenario|Islamabad
+7.6 quake in muzaffarabad again what would happen|scenario|Muzaffarabad
+اگر لاہور میں چھ شدت کا زلزلہ آ جائے تو|scenario|Lahore
+simulate M6.9 near Peshawar|scenario|Peshawar
+how many people are in the shaking zone|impact|
+us zalzale se kitna nuqsan hua hoga|impact|
+which towns were hit hardest by the quake|impact|
+zalzale ka asar kin shehron par hua|impact|
+aur jhatke ayenge kya|aftershock|
+could another big one follow|aftershock|
+mazeed jhatkon ka kitna chance hai|aftershock|
+کیا مزید جھٹکے آئیں گے|aftershock|
+are your predictions any good|accuracy|
+tumhari forecast pe yaqeen kyun karun|accuracy|
+how often have you been wrong|accuracy|
+quetta me kitne zalzale ate hain normally|seismicity|Quetta
+is seismic activity higher than usual in japan|seismicity|Japan
+how often do big earthquakes happen near Karachi|seismicity|Karachi
+mujhe bata dena agar karachi ke paas toofan aye|addRule|Karachi
+ping me if there's a quake over 6 in turkey|addRule|Turkey
+jab bhi lahore me zalzala aye mujhe message karna|addRule|Lahore
+send me a notification for hijacked planes|addRule|
+let me know when news mentions NED|addRule|
+مجھے بتانا جب کوئٹہ میں زلزلہ آئے|addRule|Quetta
+which alerts have i set|rules|
+mere alerts kya kya hain|rules|
+cancel all my alerts|clearRules|
+saare alert khatam kar do|clearRules|
+gulshan iqbal karachi ko mera ghar bana do|addPlace|Karachi
+remember lahore as nani ka ghar|addPlace|Lahore
+add my office in clifton karachi|addPlace|Karachi
+ghar wali jagah delete karo|removePlace|
+mere places dikhao|myPlaces|
+is it ok to travel to gwadar tomorrow|place|Gwadar
+is my family in multan okay|place|Multan
+karachi me sab khairiyat hai|place|Karachi
+kya abhi peshawar jana safe hai|place|Peshawar
+کیا میرا گھر محفوظ ہے|place|
+what should i be worried about today|brief|
+aj dunya me kya chal rha hai|brief|
+give me the big picture|brief|
+sab se khatarnak cheez abhi kya hai|brief|
+آج کی اہم باتیں بتاؤ|brief|
+anything serious going on|brief|
+latest from sudan|news|Sudan
+aaj ki taza khabrain sunao|news|
+what are papers saying about the ceasefire|news|
+geo news kya keh raha hai|news|
+تازہ ترین خبریں سناؤ|news|
+sailab kahan aya hua hai|disasters|
+any active volcanoes right now|disasters|
+is there a cyclone in the arabian sea|disasters|
+jungle me aag kahan lagi hai|disasters|
+show me floods in Bangladesh|disasters|Bangladesh
+is anyone messing with gps near kaliningrad|gps|
+planes losing gps signal where|gps|
+gps signal kahan kharab ho rahe hain|gps|
+which ships vanished from tracking|sea|
+konse jahaz ne tracker band kia|sea|
+ships meeting in the middle of the sea|sea|
+koi jahaz gol gol ghoom raha hai|circling|
+is any plane going round in circles|circling|
+space station kab guzrega islamabad se|passes|Islamabad
+iss dekhne ka time batao karachi|passes|Karachi
+can i spot starlink tonight from hunza|passes|Hunza
+how many astronauts are up there|space|
+will there be northern lights tonight|space|
+agla rocket kab launch hoga|launches|
+upcoming spacex launch|launches|
+dollar kitne ka hua aj|markets|
+aaj sone ka bhao|markets|
+price of bitcoin|markets|
+psx kahan band hui|markets|
+آج ڈالر کتنے کا ہے|markets|
+riyal to pkr|markets|
+any new hacking campaigns|cyber|
+latest exploited vulnerabilities|cyber|
+which undersea cables land in karachi|cables|Karachi
+pakistan me internet kis cable se ata hai|cables|Pakistan
+how many km between lahore and karachi|distance|
+karachi se dubai kitna door hai|distance|
+lahore to islamabad distance|distance|
+who owns this domain google.com|recon|
+is dawn.com ka certificate valid hai|recon|
+track PK 300|find|
+EK601 kahan pohancha|find|
+where is the ship ever given|find|
+take me to paris|goto|Paris
+hunza le chalo|goto|Hunza
+map ko karachi pe le jao|goto|Karachi
+نقشے پر استنبول دکھاؤ|goto|Istanbul
+zoom in on taiwan|goto|Taiwan
+show me ships|showLayer|
+jahaz dikhao sare|showLayer|
+display all nuclear reactors|showLayer|
+satellites wali layer kholo|showLayer|
+hide the aircraft|layers|
+jahaz wali layer hata do|layers|
+switch on rain radar|layers|
+bijli ghar on karo|layers|
+globe wala view karo|mode|
+go back to flat map|mode|
+show the past week like a movie|replay|
+pichle hafte ka sab chala ke dikhao|replay|
+satellite wala naqsha lagao|basemap|
+make the map dark|basemap|
+clear everything off the map|preset|
+send this view to my friend|share|
+link copy kar do|share|
+make me a pdf report on turkey|report|Turkey
+pakistan ki situation report bana do|report|Pakistan
+download the earthquake data|export|
+excel me nikal do data|export|
+tell me about bangladesh|country|Bangladesh
+nepal ke baare me batao|country|Nepal
+1122 ka number kya hai|emergency|
+police ka number do|emergency|
+ambulance chahiye|emergency|
+assalamualaikum|hello|
+hey nigehban|hello|
+bohat shukriya|thanks|
+great thanks a lot|thanks|
+tum kya kya kar sakte ho|help|
+what are you|help|
+chup karo|quiet|
+mujhe biryani ki recipe do|unknown|
+play some music|unknown|
+set an alarm for 7am|unknown|
+mera homework kar do|unknown|
+who won the cricket match yesterday|unknown|
+order a pizza|unknown|
+write a poem about rain|unknown|
+kal meeting hai yaad dilana|unknown|
+بجلی کا بل کتنا آیا|unknown|
+turn off the kitchen lights|unknown|
+tell me a joke|unknown|
+mujhe neend nahi aa rahi|unknown|

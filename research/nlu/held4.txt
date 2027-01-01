@@ -1,0 +1,115 @@
+thinking of buying an apartment near Gwadar port, any natural dangers|t_risk
+Murree mein ghar lena chahiye ya nahi zalzale ke hisab se|t_risk
+got a text that I won 50000 rupees from jeeto pakistan|t_scam
+is link par click karun kya bank ne bheja hai|t_scam
+my aunt forwarded that a cyclone will destroy Karachi on Friday|t_rumour
+kya waqai islamabad mein dhamaka hua hai|t_rumour
+should I keep my asthmatic son indoors today|t_outside
+sham ko walk par jana theek rahega sehat ke liye|t_outside
+hot oil fell on my arm|t_guide
+baby has something stuck in the throat|t_guide
+my maize looks dry when is the next watering due|t_water
+kinnow ke bagh ko kitna pani chahiye|t_water
+can i put herbicide on the wheat this evening|t_spray
+hawa tez hai spray ho sakta hai kya|t_spray
+is there blight danger for tomatoes this month|t_cropweather
+raat ko kohra girega to sarson kharab hogi|t_cropweather
+map the weak spots in my cotton field|t_field
+upar se dekh kar batao fasal kahan kamzor hai|t_field
+how dry has this winter been in Quetta compared to other years|t_drought
+rainfall deficit in Sindh|t_drought
+milk is going down because of the heat what should I expect tomorrow|t_cattle
+murghiyon aur bhainson ke liye kal garmi kitni hogi|t_cattle
+units per month from 7kw panels in Peshawar|t_solar
+chhat par panel lagaun to kitna bill bachega|t_solar
+lights go out 8 hours a day which battery should I get|t_backup
+1 fridge 3 pankhe chalane ke liye inverter|t_backup
+how rough is the water off Ormara|t_boat
+juma ko samandar mein shikar ke liye mausam|t_boat
+if a magnitude 9 hits near Sumatra when do waves reach Sri Lanka|t_tsunami
+tsunami ka khatra hai kya Gwadar ko|t_tsunami
+who is loitering near the Strait of Hormuz|t_ships
+Karachi port par rush hai kya|t_ships
+is wind ok for my mavic at noon|t_drone
+drone se shooting karni hai kal shaam mausam|t_drone
+visibility at Multan airport|t_airport
+dhund ki wajah se flight late hogi kya|t_airport
+loud helicopter circling above us what is it|t_overhead
+abhi upar se jo jahaz gaya wo kaunsa tha|t_overhead
+cricket practice at 3pm in this heat ok|t_heatwork
+site par kaam rokna parega kya garmi ki wajah se|t_heatwork
+looking for a dry day to plaster and paint|t_window
+kapray kab dhoun ke sookh jayein|t_window
+we marry on 18 december in Hunza, what weather do we expect|t_date
+14 august ko Lahore mein aam tor par barish hoti hai|t_date
+taking the M-2 to Lahore tonight is there smog|t_trip
+Gilgit se Skardu by road kal|t_trip
+do they advise against going to Sudan|t_country
+kya Thailand ghoomne jana mehfooz hai sarkari advice kya hai|t_country
+monitor these 60 schools for floods|t_sites
+hamari warehouses mein se kaun khatre mein hai|t_sites
+my roof blew off on 27 may 2023, how strong was the wind|t_evidence
+prove that it hailed in Swat last year on 14 april|t_evidence
+number of residents in a 15 km circle around Tarbela|t_people
+yahan 20 km ke daire mein kitni abadi|t_people
+is iran offline|t_internet
+mulk bhar mein net bandh hai ya sirf mera|t_internet
+whose forecast should I believe for Lahore|t_tuned
+kal ka sahi temperature kaunsa model batata hai|t_tuned
+anything big just starting to hit the news|t_signals
+abhi abhi kya breaking chal raha hai|t_signals
+could this selfie really be from 6 am in Dubai given the shadows|t_shadow
+is tasveer ka waqt saye se nikalo|t_shadow
+show the lake five years ago and today|t_satellite
+Tarbela dam pehle kaisa tha ab kaisa hai space se|t_satellite
+jumma time and qibla for Birmingham|t_prayer
+aaj iftari kitne baje hai|t_prayer
+is the shawwal moon likely on saturday evening|t_moon
+muharram ka chand kis din dikhega|t_moon
+is jupiter up tonight|t_tonight
+aaj raat tootne wale tare nazar aayenge|t_tonight
+push the warnings to our discord|t_connect
+alerts ko telegram group mein bhejna hai|t_connect
+can other programs read your data|t_developer
+website par lagane ka code do|t_developer
+what is the situation in the world|brief
+anything I should know this morning|brief
+Peshawar mein sab khairiyat hai|place
+are my parents ok in Muzaffarabad|place
+will it be cold in Quetta tonight|weather
+kal Lahore mein mausam|weather
+any tremors reported near Chitral|quakes
+sab se bara zalzala aaj ka|quakes
+who was hit by the latest quake|impact
+how many people felt it|impact
+if a 7.8 strikes Rawalpindi what happens|scenario
+chance of another big shake after this one|aftershock
+is the smog bad in Faisalabad|air
+headlines about Turkey|news
+gps not working for pilots near Beirut|gps
+ships that went dark in the baltic|sea
+iss kab guzrega Karachi se|passes
+aurora tonight|space
+next rocket|launches
+dollar kitne ka hai|markets
+latest software holes being exploited|cyber
+undersea cables of Pakistan|cables
+info on Bangladesh|country
+Lahore to Dubai how far|distance
+follow flight PK303|find
+take me to Tokyo|goto
+hide the satellites|layers
+make it a globe|mode
+play the last week|replay
+save Multan as my office|addPlace
+warn me if a quake over 6 happens near Tokyo|addRule
+tell me if it will rain hard in Karachi|addRule
+print a report on Turkey|report
+what can you do|help
+ambulance number|emergency
+shukriya|thanks
+who won the world cup|unknown
+mujhe neend aa rahi hai|unknown
+translate hello to french|unknown
+biryani kaise banti hai|unknown
+set a timer for ten minutes|unknown

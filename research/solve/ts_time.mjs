@@ -1,0 +1,5 @@
+import { loadSea, coarser, march, arrival } from './fmm.mjs'; import { readFileSync, writeFileSync } from 'node:fs';
+const s5 = loadSea('out/sea.gz'), s10 = coarser(s5); console.log('grids', s5.ny, s10.ny);
+const J = JSON.parse(readFileSync('out/ts_obs.json')); const grid = process.argv[2] === '10' ? s10 : s5, rad = +process.argv[3] || 0, o2 = process.argv[4] !== 'o1'; let t0 = performance.now(), k = 0; const out = [];
+for (const e of J) { const M = e.mag || 7.5, Lk = 10 ** (-2.37 + 0.57 * M), Wk = 10 ** (-1.86 + 0.46 * M); const L = rad === 0 ? 0 : 1000 * Math.min(350, rad === 1 ? Lk / 2 : rad === 2 ? Wk / 2 : rad === 3 ? Lk / 4 : Wk / 2.8); const m = march(grid, e.lat, e.lon, { radius: L, maxHours: 32, order2: o2 }); k++; if (!m) continue; for (const o of e.obs) { const a = arrival(m, grid, o.lat, o.lon); out.push([e.id, e.mag, o.type, o.km, o.h, a, o.year]); } }
+console.log('events', k, 'ms per event', ((performance.now() - t0) / k).toFixed(0)); writeFileSync(`out/ts_pred_${process.argv[2]}_${process.argv[3] || 0}_${o2 ? 'o2' : 'o1'}.json`, JSON.stringify(out));

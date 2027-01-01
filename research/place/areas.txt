@@ -1,0 +1,45 @@
+Malir, Karachi|24.89|67.20|12|malir|ملیر
+Korangi, Karachi|24.84|67.13|13|korangi|کورنگی
+Landhi, Karachi|24.85|67.20|13|landhi|لانڈھی
+Saddar, Karachi|24.86|67.02|14|saddar|صدر
+Clifton, Karachi|24.81|67.03|13|clifton,clifton karachi|کلفٹن
+DHA Karachi|24.79|67.06|13|dha karachi,defence karachi,dha|ڈیفنس,ڈفینس
+Lyari, Karachi|24.87|66.99|14|lyari|لیاری
+Nazimabad, Karachi|24.91|67.03|13|nazimabad|ناظم آباد
+North Nazimabad, Karachi|24.94|67.04|13|north nazimabad|نارتھ ناظم آباد
+Orangi Town, Karachi|24.95|67.00|13|orangi,orangi town|اورنگی
+Gulistan-e-Johar, Karachi|24.91|67.13|13|gulistan e johar,gulistan johar,johar|گلستان جوہر,جوہر
+Surjani Town, Karachi|25.02|67.06|13|surjani,surjani town|سرجانی
+Federal B Area, Karachi|24.93|67.07|13|federal b area,fb area|فیڈرل بی ایریا
+Baldia Town, Karachi|24.93|66.96|13|baldia,baldia town|بلدیہ ٹاؤن
+Bahria Town Karachi|25.03|67.31|12|bahria town,bahria town karachi|بحریہ ٹاؤن,بحریہ ٹائون
+Keamari, Karachi|24.82|66.98|13|keamari,kemari|کیماڑی
+Gulberg, Lahore|31.52|74.35|13|gulberg|گلبرگ
+Model Town, Lahore|31.48|74.32|13|model town|ماڈل ٹاؤن
+Johar Town, Lahore|31.47|74.27|13|johar town|جوہر ٹاؤن
+DHA Lahore|31.47|74.41|13|dha lahore,defence lahore|
+Washington, D.C.|38.90|-77.04|11|washington,washington dc,washington d c|واشنگٹن,واشنگٹن ڈی سی
+Nanga Parbat|35.24|74.59|10|nanga parbat|نانگا پربت
+Deosai National Park|34.98|75.4|10|deosai|دیوسائی,دیوسائی نیشنل پارک
+Malam Jabba|34.80|72.57|11|malam jabba|مالم جبہ,مالم جبا
+Mohenjo-daro|27.33|68.14|11|mohenjo daro,moenjodaro|موہنجو دڑو
+Waziristan|32.7|69.9|8|waziristan|وزیرستان
+Swat Valley|35.2|72.4|9|swat valley|وادی سوات
+Neelum Valley|34.7|74.1|9|neelum valley,neelam valley|وادی نیلم
+Europe|50|15|4|europe|یورپ
+Asia|34|90|3|asia|ایشیا
+Africa|4|20|3|africa|افریقہ,افریقا
+South America|-16|-60|3|south america|جنوبی امریکہ
+North America|45|-100|3|north america|شمالی امریکہ
+Antarctica|-82|0|3|antarctica|انٹارکٹیکا
+South Asia|23|78|4|south asia,janubi asia|جنوبی ایشیا
+Bahadurabad, Karachi|24.88|67.07|14|bahadurabad|بہادرآباد
+Anarkali, Lahore|31.57|74.31|15|anarkali|انارکلی
+Nagan Chowrangi, Karachi|24.97|67.07|15|nagan chowrangi|ناگن چورنگی
+Zaman Town, Karachi|24.82|67.13|14|zaman town|زمان ٹاؤن,زمان ٹائون
+Port Grand, Karachi|24.84|66.99|15|port grand|پورٹ گرانڈ
+Sea View, Karachi|24.79|67.04|14|sea view karachi,seaview|سی ویو
+Mall Road, Lahore|31.56|74.33|14|mall road|مال روڈ
+Banbhore|24.75|67.52|12|bhambore,banbhore|بھمبھور
+Tibet|31.5|88|5|tibet|تبت
+Gulshan-e-Iqbal, Karachi|24.92|67.09|13|gulshan|گلشن,گلشن اقبال

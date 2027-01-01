@@ -1,0 +1,135 @@
+bhai pindi me aj raat barish ka chance hai kya|weather|Rawalpindi
+sialkot ka weather kesa rahe ga weekend pe|weather|Sialkot
+what's it like outside in Doha|weather|Doha
+kitna temperature hai is waqt multan ka|weather|Multan
+is it going to be sweltering in Jacobabad|weather|Jacobabad
+hyderabad me loo chal rahi hai kya|weather|Hyderabad
+سکھر میں آج کتنی گرمی پڑ رہی ہے|weather|Sukkur
+umbrella leni parhegi lahore me|weather|Lahore
+fog on the motorway near Sheikhupura tonight|weather|Sheikhupura
+how clean is the air in beijing|air|Beijing
+gujranwala ka aqi check karo|air|Gujranwala
+smog ki wajah se faisalabad ki hawa kaisi hai|air|Faisalabad
+dust levels over Karachi|air|Karachi
+abhi abhi zalzala mehsoos hua kahan ka tha|quakes|
+swat me zalzaly ki kia khabar hai|quakes|
+list tremors bigger than 5 this week|quakes|
+nepal me koi earthquake aya kia|quakes|Nepal
+has Tokyo had a quake today|quakes|Tokyo
+راولپنڈی میں زلزلے کے جھٹکے|quakes|Rawalpindi
+biggest shake of the last few days|quakes|
+suppose a 7.2 happens right under Lahore|scenario|Lahore
+karachi pe 8 ka zalzala aa jae to kitni tabahi hogi|scenario|Karachi
+run a magnitude 6.8 scenario for Peshawar|scenario|Peshawar
+اگر اسلام آباد میں سات کا زلزلہ آیا تو کیا ہوگا|scenario|Islamabad
+how would delhi cope with a 7.5|scenario|Delhi
+kitne log is zalzale ki zad me aye|impact|
+who got shaken the most by that earthquake|impact|
+population exposed to the last big quake|impact|
+expect any more shaking after this|aftershock|
+baad me aur jhatke lagne ka kitna imkan hai|aftershock|
+odds of another strong one this week|aftershock|
+کیا دوبارہ زلزلہ آنے کا خطرہ ہے|aftershock|
+do your forecasts actually work|accuracy|
+tumhari peshgoi kitni dafa sahi nikli|accuracy|
+prove that your numbers are reliable|accuracy|
+islamabad fault line pe hai kya|seismicity|Islamabad
+how earthquake prone is Quetta|seismicity|Quetta
+history of strong quakes around Istanbul|seismicity|Istanbul
+batao zara koi khatray wali baat to nahi multan me|place|Multan
+should we cancel our trip to Murree|place|Murree
+dubai me mera bhai hai wahan sab theek hai na|place|Dubai
+is it dangerous to be in Kabul right now|place|Kabul
+میں لاہور جا رہا ہوں کیا حالات ٹھیک ہیں|place|Lahore
+quetta safe hai travel ke liye|place|Quetta
+anything big happening anywhere|brief|
+subah se kya kya hua dunya me|brief|
+mujhe jaldi se aaj ka khulasa de do|brief|
+which crisis needs attention first|brief|
+اس وقت سب سے خطرناک صورتحال کہاں ہے|brief|
+what's the news from Gaza|news|Gaza
+bbc urdu ki khabren|news|
+ukraine ki latest update khabar|news|Ukraine
+read me today's top stories|news|
+imf aur pakistan ke bare me khabar|news|Pakistan
+ایران کے بارے میں تازہ خبر|news|Iran
+is a storm heading for Karachi|disasters|Karachi
+kya sindh me sailab ka khatra hai|disasters|Sindh
+where are wildfires burning|disasters|
+which volcanoes are erupting|disasters|
+which areas have bad satellite navigation today|gps|
+is gps working properly around Beirut|gps|Beirut
+jahazon ka gps kis jagah jam ho raha|gps|
+any tanker switched its transponder off|sea|
+kon se ship achanak gayab ho gaye|sea|
+suspicious boat activity|sea|
+helicopter upar chakkar kyun laga raha hai|circling|
+planes orbiting over a city|circling|
+kal raat iss kis time nazar aega lahore se|passes|Lahore
+space station visible from Dubai tonight?|passes|Dubai
+abhi space me kitne insan hain|space|
+is a solar storm coming|space|
+when does the next falcon 9 go up|launches|
+rocket ka agla launch kab ka hai|launches|
+aj dollar open market me kitne ka hai|markets|
+gold ka rate batana zara|markets|
+is bitcoin up or down|markets|
+kse 100 ka kya haal hai|markets|
+سونے کا آج کا بھاؤ|markets|
+is there any new ransomware going around|cyber|
+new security holes being exploited|cyber|
+how does internet reach Pakistan under the sea|cables|Pakistan
+submarine cables near Egypt|cables|Egypt
+islamabad se murree kitne km hai|distance|
+how long is the trip from London to Dubai in km|distance|
+whose site is example.org|recon|
+find flight QR 632|find|
+PK 757 abhi kahan hai|find|
+locate hubble|find|
+istanbul dikhana map pe|goto|Istanbul
+go over to new zealand|goto|New Zealand
+مجھے کراچی کا نقشہ دکھاؤ|goto|Karachi
+let me see all satellites|showLayer|
+fauji jahaz dikhao|showLayer|
+ports aur bandargahen dikhao|showLayer|
+aircraft band kar do|layers|
+turn the wind layer on|layers|
+cables hata dein|layers|
+globe dikhao|mode|
+switch back to the 2d map|mode|
+go back in time seven days|replay|
+satellite imagery please|basemap|
+street map laga do|basemap|
+sab layers saaf kar do|preset|
+give me a link to this map|share|
+ye link whatsapp karna hai|share|
+write up a sitrep for Turkey|report|Turkey
+karachi ki report pdf me chahiye|report|Karachi
+save the quakes as csv|export|
+tell me when there's shaking near my home|addRule|
+karachi me aqi kharab ho to khabar dena|addRule|Karachi
+notify me about any cyclone near Gwadar|addRule|Gwadar
+meri alert list dikhao|rules|
+remove every alert|clearRules|
+my home is in Gulberg Lahore|addPlace|Lahore
+abbu ka ghar multan me hai save karlo|addPlace|Multan
+forget my office location|removePlace|
+meri saved jagahen dikhao|myPlaces|
+kisko call karun emergency me|emergency|
+rescue walon ka number|emergency|
+aoa kya haal hai|hello|
+good morning nigehban|hello|
+bohat acha kaam kiya shukriya|thanks|
+ye app kis kaam ati hai|help|
+teach me how to use you|help|
+bas khamosh ho jao|quiet|
+tell me a story about a king|unknown|
+mera phone charge nahi ho raha|unknown|
+kal ka lecture samjha do|unknown|
+remind me to buy milk|unknown|
+which team won psl|unknown|
+translate hello to french|unknown|
+shadi ke liye suit suggest karo|unknown|
+میرے لیے ایک غزل لکھو|unknown|
+book me a cab|unknown|
+i love you|unknown|

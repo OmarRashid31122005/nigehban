@@ -1,0 +1,119 @@
+thinking about renting in Shah Faisal colony, tell me what disasters it has seen|t_risk
+is it a mistake to build beside the Lai nullah|t_risk
+mera naya makaan zalzale wale ilaqay mein to nahi|t_risk
+a man from customs phoned that my gift is stuck and I owe duty|t_scam
+is netflix really asking me to update the card|t_scam
+mobile company keh rahi hai sim band ho jaye gi number do|t_scam
+یہ نوکری والا اشتہار فراڈ لگتا ہے|t_scam
+somebody posted that Islamabad airport is closed because of an attack|t_rumour
+padosi bol raha tha ke dam ka pani chhor diya|t_rumour
+کیا یہ بات درست ہے کہ کراچی میں سمندری طوفان آ رہا ہے|t_rumour
+pregnant wife wants to walk at 5 pm, is the air fine|t_outside
+kya aaj cycle chala kar office jaun|t_outside
+is the uv bad at noon|t_outside
+my nephew touched a live wire|t_guide
+pressure cooker phat gaya haath jal gaya|t_guide
+flood warning received, what should I pack|t_guide
+بھائی کو کرنٹ لگا ہے|t_guide
+onions planted a month ago, water today or not|t_water
+dhaan ke khet mein pani khatam ho raha hai kitna doon|t_water
+is it calm enough at dawn to apply fungicide|t_spray
+kal dopahar dawai chhirakna theek hoga|t_spray
+could the cold tonight ruin my peas|t_cropweather
+aam ke bagh ko bimari ka mausam|t_cropweather
+compare the left and right side of my wheat field from above|t_field
+میرا کھیت سبز ہے یا سوکھ رہا ہے سیٹلائٹ سے بتاؤ|t_field
+have we had enough rain since october in Chakwal|t_drought
+Thar mein qehat jaisi soorat hai|t_drought
+will tomorrow be dangerous for my sheep|t_cattle
+bhains ko nehlana parega kal kya garmi hai|t_cattle
+how much electricity would twelve 550 watt panels give me in Multan|t_solar
+solar se mahine ka kitna bachta hai|t_solar
+need to run a cpap machine through a night blackout|t_backup
+ghar ke liye lithium battery kitne ampere|t_backup
+is Saturday ok for a picnic on a boat near Manora|t_boat
+hawksbay par aaj nahana theek hai|t_boat
+if Makran slips, how long do people in Pasni have|t_tsunami
+kya 8 ke zalzale se Oman tak lehar jaye gi|t_tsunami
+is the queue outside Suez growing|t_ships
+yeh trawler hamare pani mein kya kar raha hai|t_ships
+photographing a wedding from the air tomorrow at 4|t_drone
+quadcopter kal subah urh sakta hai|t_drone
+what do the Dubai airport weather codes say|t_airport
+dhund mein Multan ki flight utregi|t_airport
+name the aircraft that just crossed my street|t_overhead
+upar jo helicopter ghoom raha hai kiska hai|t_overhead
+site crew of 20 pouring asphalt at 1 pm, safe?|t_heatwork
+rozay mein garmi mein mazdoori kitni der|t_heatwork
+when this week can I dry chillies on the roof|t_window
+chhat ki waterproofing kab karwaun|t_window
+do people see snow in Murree on 25 december normally|t_date
+valima 3 april ko lawn mein rakhein to barish ka chance|t_date
+heading to Naran with family tomorrow by car|t_trip
+Quetta jane wali road par baraf hai|t_trip
+my office wants to send me to Nigeria, what do governments advise|t_country
+Azerbaijan jana chahiye ya abhi nahi|t_country
+upload my list of 80 petrol pumps|t_sites
+hamare tamam schoolon mein se kahan khatra hai|t_sites
+a wall fell on my car on 9 june 2023, need the wind record|t_evidence
+2 saal pehle 15 august ko Lahore mein kitna pani barsa|t_evidence
+population that would be affected within 5 km of this factory|t_people
+is point ke gird kitni aabadi hai|t_people
+has Iran gone dark online|t_internet
+twitter aur whatsapp sab band kya mulk mein internet gaya|t_internet
+is the european weather model better than the american one here|t_tuned
+kis app ka mausam sahi hota hai Peshawar ke liye|t_tuned
+what started trending in local news in the last thirty minutes|t_signals
+abhi kis khabar ka zor hai|t_signals
+the photo shows a long shadow to the north, what hour was it in Oslo|t_shadow
+suraj 5 baje kahan hota hai Karachi mein|t_shadow
+how did the Aral sea look and how does it look today|t_satellite
+gwadar port ki 2005 aur 2025 ki tasveer|t_satellite
+maghrib in Dubai today|t_prayer
+kaaba kis taraf hai yahan se|t_prayer
+could the crescent be seen from Karachi on the 29th|t_moon
+is dafa rozay kab se hain|t_moon
+where is Orion at 10 pm|t_tonight
+doorbeen se aaj kya dekh sakta hoon|t_tonight
+make the alerts appear in our microsoft teams|t_connect
+telegram bot se jorna hai|t_connect
+how do I query incidents from python|t_developer
+is there an openapi file|t_developer
+did anything shake near Hunza today|quakes
+how deep was the last quake in Chile|quakes
+what if 8.1 hits Kathmandu|scenario
+how likely is a bigger one to follow|aftershock
+aqi in Delhi vs Lahore|air
+will it rain on us tonight|weather
+Karachi ka darja hararat|weather
+volcanoes erupting now|disasters
+is the Indus flooding|disasters
+show me news on Ukraine|news
+where are planes losing gps|gps
+any warships near Taiwan|sea
+where is the ISS now|passes
+will auroras be visible in Oslo|space
+upcoming rocket launches|launches
+sona kitne ka hai|markets
+what did attackers exploit this week|cyber
+undersea cable cut near Jeddah|cables
+tell me about Yemen|country
+distance between Lahore and Delhi|distance
+track EK602|find
+fly to Mount Everest|goto
+show power plants|showLayer
+remove webcams|layers
+satellite style map|mode
+show how last night unfolded|replay
+save my school in Gulshan Iqbal|addPlace
+alert me if smog gets above 300 in Lahore|addRule
+one page summary for my boss on Sudan|report
+who do I call for fire in Lahore|emergency
+what are your features|help
+salam|hello
+can you write my cv|unknown
+bhai aaj mood kharab hai|unknown
+who invented the telephone|unknown
+mujhe chai chahiye|unknown
+what is 17 times 23|unknown
+the wifi password of my neighbour|unknown

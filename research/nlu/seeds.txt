@@ -1,0 +1,555 @@
+quakes: [show me|list|any|were there any|give me|find] [recent|latest|new|big|strong|small|] (earthquakes|quakes|tremors|earthquake) [near|in|around|close to] {p}
+quakes: (was|is) there [just|] (an earthquake|a quake|a tremor|an earth quake) [in|near] {p} [today|now|this morning|last night|yesterday|]
+quakes: (did|does) (the ground|my house|the building) [just|] (shake|shook|move|tremble)
+quakes: (biggest|largest|strongest|most powerful|last|latest) (earthquake|quake|shake) [today|this week|in 24 hours|recently|]
+quakes: (kia|kya|) [abhi|aaj|kal|] {p} (mein|me|main) [koi|] (zalzala|zalzla|zilzila|bhonchal|earthquake) (aya|aaya|aya hai|aya tha|aya kya|hua)
+quakes: (zalzale|zalzaly|zalzala|zalzalay) (dikhao|dikhaen|batao|ki list|ki khabar do|kahan aye) [{p} ke qareeb|{p} ke paas|]
+quakes: (sab se bara|sabse bada|aakhri|akhri|taza) (zalzala|zalzla) (kab|kahan|konsa) (aya|tha|hai)
+quakes: (zameen|dharti|ghar) (hil rahi|hili|kanpi|hilne lagi) (hai|thi|kya|abhi)
+quakes: ({pu} میں|{pu} کے قریب|آج|ابھی) (زلزلہ|زلزلے) (آیا|آیا کیا|کب آیا|دکھاؤ|بتاؤ|آئے)
+quakes: (سب سے بڑا|تازہ|آخری) زلزلہ (کہاں آیا|کب آیا|کون سا تھا)
+quakes: jhatke (mehsoos hue|lage) (abhi|kya|{p} mein|raat ko)
+quakes: [earthquakes|quakes] (above|over|stronger than) magnitude {d} [in {p}|near {p}|this week|]
+scenario: what (if|would happen if|happens if) a[n|] [magnitude|] {d} [earthquake|quake] (hit|hits|struck|strikes|shook|came to) {p}
+scenario: (simulate|model|run|imagine|suppose|pretend) a[n|] {d} [magnitude|] (earthquake|quake|shock) (in|near|under|at) {p}
+scenario: (agar|farz karein|farz karo|maan lo) {p} (mein|me|main) {d} ka (zalzala|zalzla) (aaye|aye|aa jaye|ho|aa gaya) (to|tou|toh) (kya hoga|kitna nuqsan hoga|kitne log mutasir honge|kya ho|)
+scenario: how (bad|many deaths|much damage|deadly) would a {d} [earthquake|quake|] (in|near|at) {p} be
+scenario: (اگر|فرض کریں) {pu} میں {d} [شدت|] کا زلزلہ (آئے|آ جائے|ہو) تو (کیا ہوگا|کتنا نقصان ہوگا|)
+scenario: {p} (mein|me) {d} (magnitude|shiddat) ka zalzala (scenario|simulation|ka asar dikhao)
+scenario: worst case (earthquake|quake) (for|in|near) {p}
+impact: (how many|which|what) (people|cities|towns|villages|areas) (felt|were affected by|were hit by|are affected by|experienced) (it|the quake|the earthquake|that shake|the shaking)
+impact: (damage|impact|casualties|exposure|effect) (from|of|caused by) (the|that|last|latest) (quake|earthquake) [in {p}|near {p}|]
+impact: (us|is|last|aakhri) (zalzale|zalzaly) (se|ka|mein) (kitne log|kitna nuqsan|kaun se shehar|asar kahan|kitni tabahi) (mutasir hue|hua|hui|para|)
+impact: (kitne|kon se) (log|shehar|ilaqe) (zalzale|jhatkon) (se mutasir|ki zad mein) (hue|aye|hain)
+impact: زلزلے سے (کتنے لوگ متاثر ہوئے|کتنا نقصان ہوا|کون سے شہر متاثر ہوئے)
+impact: how (strong|bad|intense) was the shaking (in|at) {p}
+impact: (did|was) {p} (feel|hit by|affected by) (the|that) (quake|earthquake) (badly|hard|)
+aftershock: (will|could|might) there be (more|another|bigger|a second) (shocks|aftershocks|quake|shaking|one)
+aftershock: (chance|probability|risk|odds|likelihood) of (an aftershock|aftershocks|another quake|a bigger one|more shaking) [in {p}|near {p}|this week|]
+aftershock: (kya|kia|) (aur|mazeed|dobara|phir) (zalzala|jhatke|zalzale|jhatka) (aayenge|aye ga|a sakta hai|aa sakte hain|ayega) [kya|]
+aftershock: (aftershock|after shocks|baad ke jhatke) (kitne|kab tak|ka chance|ka imkan) (aayenge|hai|rahenge|)
+aftershock: (is it over|are the shocks over|is the shaking finished|will it shake again)
+aftershock: (کیا دوبارہ|مزید|پھر سے) (زلزلہ|جھٹکے) (آ سکتا ہے|آئیں گے|آنے کا امکان)
+aftershock: next [few|7|] days aftershock (forecast|outlook) [for {p}|]
+accuracy: (how|are you|is this) (accurate|reliable|correct|trustworthy) (are you|is this app|are your forecasts|is the forecast|)
+accuracy: (can|should|do) (i|we|people) (trust|rely on|believe) (you|these numbers|your forecast|this data|the app)
+accuracy: (show|what is) your (score|success rate|error rate|track record|past performance|hit rate)
+accuracy: (kitna|kitni|kitne) (sahi|durust|theek|accurate) (ho tum|hain aap|hoti hai peshgoi|forecast hai|andaza hota hai)
+accuracy: (tum par|aap par|is app par|in numbers par) (bharosa|yaqeen|aitbar) (kar sakte hain|kyun karein|karna chahiye) [kya|]
+accuracy: (آپ|تم|یہ ایپ) کتن(ے|ا|ی) (درست|صحیح|قابل اعتماد) (ہیں|ہے|ہو)
+accuracy: (were|was) (you|your prediction|the forecast) (right|wrong|correct) (last time|before|in the past)
+seismicity: (earthquake|seismic|quake) (history|record|hazard|risk|activity|statistics|frequency) (of|in|for|near) {p}
+seismicity: how (often|frequently|many times) (do|does|are there) (quakes|earthquakes|big quakes|strong earthquakes) (happen|occur|hit|strike) (in|near) {p}
+seismicity: is {p} (earthquake prone|on a fault line|in a seismic zone|seismically active|having more quakes than normal)
+seismicity: {p} (mein|me) (aam tor par|har saal|usually|kitni baar) [kitne|] (zalzale|zalzala) (aate hain|aata hai|aate rehte hain)
+seismicity: {p} (ki|ka) (zalzalon ki tareekh|zalzala record|seismic history|earthquake history|fault line)
+seismicity: {pu} میں (اکثر|ہر سال|کتنی بار) زلزلے آتے ہیں
+seismicity: b value (for|of|in) {p}
+gps: (where|is there|any|show) [is|] (gps|satnav|satellite navigation) (jamming|interference|spoofing|being jammed|not working|disruption) [near {p}|in {p}|now|]
+gps: (gps|navigation|location signal) (kahan|kidhar|{p} mein) (kharab|jam|band|disturb|block) (hai|ho raha hai|hota hai|chal raha hai)
+gps: (is|are) (gps|planes|pilots|aircraft) (jammed|being spoofed|losing navigation|affected by jamming) (in|near|over) {p}
+gps: (جی پی ایس|جی پی ایس سگنل) (کہاں خراب ہے|جام ہے کیا|کہاں کام نہیں کر رہا)
+gps: electronic warfare (map|near {p}|affecting planes)
+sea: (which|any|show|find) (ships|vessels|tankers|boats) (went dark|have gone silent|disappeared|turned off ais|stopped sending signals|switched off their tracker|off the radar)
+sea: (any|show) (suspicious|dark|shadow fleet|unusual|sanctioned|strange) (ships|vessels|tankers|ship activity)
+sea: (konse|kaun se|koi|kitne) (jahaz|ship|tanker) (ghaib|gayab|khamosh|signal band|tracker band) (hue|ho gaye|kar diya|hain)
+sea: (ship to ship|two ships|vessels|tankers) (transfer|meeting|stopped next to each other|side by side) [at sea|in the baltic|]
+sea: (مشکوک|غائب|خاموش) جہاز (دکھاؤ|کون سے ہیں|کہاں ہیں)
+circling: (any|which|show|is there a) (plane|aircraft|helicopter|jet|planes) (circling|flying in circles|in a holding pattern|loitering|orbiting) [over {p}|near {p}|now|]
+circling: (koi|kaunsa|konsa) (jahaz|plane|helicopter|tayyara) (chakkar laga raha|chakkar kaat raha|gol chakkar|ghoom raha) (hai|hai kya|)
+circling: why is (that|this|a) (plane|helicopter) (going around|circling|flying round and round) [{p}|]
+circling: (کون سا|کوئی) (جہاز|طیارہ) چکر (لگا رہا|کاٹ رہا) ہے
+passes: when (can i see|will i see|does|is) (the space station|the iss|iss|starlink|a satellite) [pass|passing|] [over|from|above|] {p}
+passes: (iss|space station|starlink|satellite) (kab|kis waqt) (nazar aye ga|dikhe ga|guzrega|{p} se guzre ga|dikhega)
+passes: (can i|how do i) (watch|spot|see) (the iss|the space station|starlink) (tonight|tomorrow|from {p}|with my eyes)
+passes: next (iss|space station|satellite) (pass|flyover|sighting) [over {p}|for {p}|]
+passes: (خلائی اسٹیشن|آئی ایس ایس) (کب نظر آئے گا|{pu} سے کب گزرے گا)
+space: (who|how many people|how many astronauts) (are|is) (in space|on the space station|in orbit|living in space) [now|right now|]
+space: (solar|geomagnetic|sun) (storm|flare|activity|weather) (today|now|level|warning|)
+space: (can i|will we) see (the aurora|aurora|northern lights) (tonight|this week|)
+space: (khala|space) (mein|me) (kitne log|kaun|kitne astronaut) (hain|hai)
+space: (suraj|sooraj) (ka toofan|ki activity|pe toofan) (aya kya|hai|)
+space: خلا میں (کتنے لوگ|کون) (ہیں|ہے)
+launches: (next|upcoming|when is the next|show) (rocket launch|launch|space launch|rocket|satellite launch|falcon 9 launch|spacex launch|nasa launch) [today|this week|]
+launches: (rocket|racket) (kab|kahan se) (jaye ga|launch hoga|urega|chhore ga|chorenge)
+launches: (agla|naya) (launch|rocket) (kab hai|kab hoga|konsa hai)
+launches: (راکٹ|اگلا راکٹ) کب (جائے گا|لانچ ہوگا|چھوڑا جائے گا)
+recon: (check|scan|lookup|look up|who owns|is|whois) (example.com|dawn.com|site abc.pk|neduet.edu.pk|8.8.8.8|myshop.net) [safe|down|certificate|dns|]
+recon: (website|domain|site) (test.org|jang.com.pk|xyz.io) (check karo|kis ki hai|safe hai kya|ka malik kaun hai)
+recon: where is (the server|the website|this ip|ip) [1.1.1.1|example.org|] (hosted|located|)
+markets: (what is|what's|show|check|tell me) [the|] (dollar rate|gold price|price of gold|bitcoin price|oil price|stock market|exchange rate|psx index|kse 100|share prices|petrol price|silver price) [today|now|]
+markets: (dollar|usd|sona|gold|bitcoin|petrol|riyal|dirham|pound|euro|chandi|tel) (kitne ka hai|ka rate|ki qeemat|ka bhao|kitna mehnga hua|ka rate kya hai|kahan pohancha) [aaj|abhi|]
+markets: (convert|how much is|change) (100|50|one|20) (dollars|usd|euro|riyal|pounds|dirham) (to|in|into) (pkr|rupees|pakistani rupees|usd)
+markets: (stock market|share bazaar|psx|market) (kaisi hai|gir gayi|upar hai|kahan khari hai|ka haal) [aaj|kya|]
+markets: (ڈالر|سونے|پیٹرول|ریال|بٹ کوائن|چاندی) (کی قیمت|کا ریٹ|کا بھاؤ|کتنے کا ہے) [آج|کیا ہے|بتاؤ|]
+markets: how (are|is) (the markets|stocks|crypto|wall street|the economy|bitcoin|ethereum) (doing|today|performing)
+cyber: (latest|new|any|show) (cyber attacks|hacks|malware|ransomware|botnets|vulnerabilities|security flaws|cve|cyber threats|zero days) [today|this week|online|]
+cyber: (cyber|hacking|virus|internet) (hamla|hamle|attack|khatra|threat) (hua|ho raha|kya hai|chal raha) [kya|hai|]
+cyber: (which|what) software (should i patch|is being exploited|has a security hole)
+cyber: (سائبر حملہ|ہیکنگ) (ہوا|کی خبر|کہاں ہوا)
+cables: (which|what|show|list) (submarine|undersea|internet|underwater|fibre) (cables|cable) [land in|connect|serve|reach|near|of] {p}
+cables: {p} (mein|me|ka|ki) (internet cable|samundri cable|submarine cable|internet) (kahan se aati hai|kaunsi hai|kitni hain|kis raste ata hai|)
+cables: (is|are) (the|any) (undersea|internet|submarine) (cable|cables) (cut|broken|damaged) [near {p}|]
+cables: {pu} (کی انٹرنیٹ کیبل|میں سمندری کیبل) (کون سی ہے|کہاں ہے)
+distance: (how far|what is the distance|how many miles|how many kilometres) (is it|) (from|between) {p} (to|and) {p}
+distance: {p} (se|to) {p} (kitna door|kitni door|ka fasla|kitne kilometer|kitne km|ka safar) (hai|)
+distance: {p} (aur|and) {p} (ke darmiyan|ke beech) (fasla|distance|kitna fasla) [hai|batao|]
+distance: {pu} سے {pu} (کتنا دور ہے|کا فاصلہ|کتنے کلومیٹر ہے)
+distance: (flight time|how long is the flight|how long to fly) (from|between) {p} (to|and) {p}
+air: (how is|what is|check|is) (the|) (air quality|aqi|air|pollution|smog) [level|bad|good|] (in|at|near) {p} [today|now|]
+air: {p} (ki|ka|mein|me) (hawa|fiza|aqi|smog|aloodgi|dhund|pollution) (kaisi|kitni|kitna|kitna kharab|saaf) (hai|hai aaj|he)
+air: (should i|do i need to) (wear a mask|stay indoors|close the windows) (in {p}|because of smog|because of pollution|today)
+air: (kya|) (mask|mask pehenna|bahar walk karna|bahar nikalna) (zaroori hai|theek hai|chahiye) (smog mein|{p} ki hawa mein|dhuen ki wajah se)
+air: {pu} (کی ہوا|میں سموگ|میں آلودگی|کی فضا) (کیسی ہے|کتنی ہے|خراب ہے)
+air: (pm 2.5|pm2.5|pm10|dust|smoke) (level|levels|) (in|over) {p}
+weather: (what is|how is|tell me|) [the|] (weather|temperature|forecast|climate) [like|] (in|for|at) {p} [today|tomorrow|this weekend|tonight|now|]
+weather: (will|is) it (rain|snow|be hot|be cold|be windy|raining|sunny|cloudy|foggy) [going to|] [in|at] {p} [today|tomorrow|tonight|]
+weather: {p} (ka|ki|mein|me|main) (mausam|mosam|mousam|garmi|sardi|barish|thand|dhoop|temperature) (kaisa hai|kesa he|hogi kya|kitni hai|hogi|kitna hai|batao|ka hal)
+weather: (kal|aaj|parson|raat ko) {p} (mein|me) (barish|baarish|toofani barish|dhoop|garmi|thand|baraf bari|barf) (hogi|hogi kya|paregi|hai kya|ho rahi hai)
+weather: (chhata|umbrella|jacket|sweater|garam kapre) (le kar jaun|chahiye|pehnun|lena hai) [kya|] [{p} mein|aaj|]
+weather: (do i need|should i bring|should i take) (an umbrella|a coat|a jacket|sunscreen|warm clothes) (in {p}|for {p}|today|tomorrow|tonight)
+weather: how (hot|cold|windy|humid|warm) is (it|) [in|at] {p} [right now|today|]
+weather: {pu} (میں|کا) (موسم|بارش|گرمی|سردی|درجہ حرارت|دھوپ) (کیسا ہے|ہوگی|کتنی ہے|کتنا ہے|بتاؤ|پڑے گی)
+news: (show|read|give me|what is|tell me|any) [the|] (latest|top|breaking|new|today's|) (news|headlines|stories|updates) [about|on|from|in] ({p}|the war|the election|trade|technology|oil|sports|)
+news: {p} (ki|se|ke bare mein|mein) (khabar|khabrein|khabrain|news|taza khabar) (batao|sunao|dikhao|kya hai|do)
+news: (aaj ki|taza|nayi|barhi) (khabrein|khabrain|surkhiyan|news|khabar) (sunao|batao|kya hain|dikhao|parho)
+news: what (are|is) (the media|newspapers|journalists|people|reporters|channels) (saying|reporting|writing) (about|on) ({p}|the crisis|the strike|the talks)
+news: {pu} (کی خبریں|کی تازہ خبر|سے خبر) (بتاؤ|سناؤ|دکھاؤ|کیا ہے)
+news: (آج کی|تازہ|بڑی) (خبریں|سرخیاں|خبر) (سناؤ|بتاؤ|کیا ہیں)
+news: what happened (in|at) {p} (today|yesterday|last night|)
+place: (is|how is) {p} (safe|ok|okay|alright|in danger|at risk) [right now|today|for travel|to visit|]
+place: (is it safe|can i go|should i travel|is it fine) (to go to|to visit|in|to) {p} [now|this week|with family|]
+place: {p} (mein|me|ka|ke) (halat|haal|halaat|hal|sab) (kaise hain|kaisa hai|theek hai|kya hai|kaisi hai) [abhi|aaj|]
+place: (kya|kia) {p} (jana|mein rehna|ka safar) (safe|theek|mehfooz|khatarnak) (hai|hai abhi|hoga)
+place: (my family|my parents|ammi abu|mere ghar wale|bhai|my brother) (is|are|) (in|) {p} (are they safe|mein hain theek hain|anything to worry about|is everything ok there)
+place: {pu} (محفوظ ہے|کے حالات کیسے ہیں|میں سب خیریت ہے|جانا ٹھیک ہے) [کیا|]
+place: (check|status of|condition of) (my home|home|mera ghar|{p}|my city) [please|for dangers|]
+place: (mere|hamare) (ghar|ilaqe|shehar) (mein|ke paas|ke qareeb) (koi khatra|sab theek|koi masla) (hai|hai kya|)
+brief: (what is|what's|anything) (happening|going on|new|important|urgent|big) (in the world|around the world|globally|right now|today|at the moment)
+brief: (give me|show|read) (a|the) (summary|overview|briefing|daily brief|round up|quick update) [of today|of the world|]
+brief: (duniya|dunya|world) (mein|me|ka|ki) (kya ho raha|kya chal raha|halat kya hain|haal kya|sab se bari baat) (hai|aaj|abhi|)
+brief: (aaj|abhi|is waqt) (sab se|sabse) (bara|ahem|khatarnak|serious) (masla|waqia|incident|khatra|event) (kya hai|konsa hai|kahan hai)
+brief: (top|worst|most dangerous|biggest|main) (events|incidents|crises|problems|threats|things) (now|today|this week|)
+brief: (دنیا میں|آج|اس وقت) (کیا ہو رہا ہے|سب سے اہم کیا ہے|کیا خاص ہے|سب سے بڑا خطرہ کیا ہے)
+brief: (mujhe|) (khulasa|mukhtasar|summary|update) (do|batao|dedo) [aaj ka|duniya ka|]
+brief: (catch me up|what did i miss|fill me in|bring me up to date|what should i know)
+disasters: (any|show|where are|list) (floods|cyclones|hurricanes|storms|volcanoes|wildfires|disasters|droughts|landslides|tsunamis) [near {p}|in {p}|now|right now|]
+disasters: (sailab|toofan|aag|cyclone|barish se tabahi|landslide) (kahan|kidhar|{p} mein) (aya|aya hai|lagi|lagi hui hai|hai|aa raha hai)
+disasters: is (a|the) (hurricane|cyclone|storm|typhoon|flood|wildfire) (coming|heading|moving) (to|towards|near) {p}
+disasters: (which|what) (volcano|volcanoes) (is|are) (erupting|active)
+disasters: (سیلاب|طوفان|آگ) (کہاں ہے|کہاں آیا|{pu} میں ہے کیا|کب آئے گا)
+country: (tell me about|give me facts about|information about|profile of|describe) (pakistan|india|japan|turkey|iran|france|kenya|brazil|egypt|china)
+country: (pakistan|india|japan|turkey|iran|china|saudi arabia) (ke bare mein|ke baare me|ki maloomat|ka taaruf) (batao|do|bataein|)
+country: (population|capital|facts|overview) of (pakistan|japan|turkey|iran|nigeria|spain)
+country: (پاکستان|جاپان|ایران|ترکی) کے بارے میں (بتاؤ|معلومات دو)
+find: (track|find|where is|locate|follow) (flight|the flight|the ship|vessel|the plane|satellite|the aircraft) (PK 203|EK 612|MSC GULSUN|QR629|hubble|BA 117|TK708|evergreen ace)
+find: (flight|jahaz|ship) (PK 301|EK 606|G9 548|ever forward) (kahan hai|kahan pahuncha|kidhar hai|track karo)
+find: (PK 788|EK602|TK 709|QR 604) (kahan hai|status|live|where now)
+goto: (go to|take me to|fly to|zoom to|show me|open|move to|jump to) {p} [on the map|on map|]
+goto: {p} (dikhao|le chalo|dikha do|pe jao|par zoom karo|ka map|map par dikhao|kholo)
+goto: (نقشے پر|) {pu} (دکھاؤ|لے چلو|پر جاؤ|کھولو)
+goto: (map|naqsha|naqshe) (ko|par|pe) {p} (le jao|dikhao|kholo|)
+showLayer: (show|display|see|view|let me see) [all|the|] (ships|planes|satellites|military aircraft|cables|nuclear plants|power stations|ports|cameras|volcanoes|fires|rain radar|wind|live cams) [on the map|]
+showLayer: (ships|satellites|jahaz|tayyare|fauji jahaz|bandargahen|cameras|bijli ghar|cables) (dikhao|dikhaen|dikha do|dekhne hain|kahan hain)
+showLayer: (جہاز|سیٹلائٹ|طیارے|بندرگاہیں|بجلی گھر) (دکھاؤ|دکھائیں|کہاں ہیں)
+layers: (turn on|turn off|enable|disable|hide|switch off|remove|add|activate) [the|] (ships|planes|aircraft|satellites|cables|rain|radar|wind|news|fires|quakes|cameras|ports|night|military) [layer|please|]
+layers: (ships|jahaz|satellites|barish|cables|news|hawa|aircraft|zalzale) (wali|ki|) (layer|) (band karo|hata do|chalao|lagao|on karo|off karo|laga do|hatao)
+layers: (جہاز|سیٹلائٹ|بارش|خبریں) (بند کرو|ہٹا دو|چلاؤ|لگاؤ|آن کرو)
+mode: (switch to|show|open|go to|change to) [the|] (3d|globe|3d globe|2d|flat map|2d map|normal map) [view|mode|]
+mode: (3d|globe|gol zameen|2d|seedha map) (karo|dikhao|mode|view|pe jao|kholo)
+mode: (تھری ڈی|گلوب|ٹو ڈی) (دکھاؤ|کرو)
+replay: (replay|play back|rewind|show|play) (the last|the past|last|past) (week|7 days|few days|three days) [on the map|]
+replay: (pichla|pichle|guzra hua) (hafta|hafte|saat din|week) (chalao|play karo|dobara dikhao|dikhao)
+replay: (time machine|time slider|go back in time|timeline)
+replay: (stop|close|end) (the replay|replay|playback)
+basemap: (change|switch|use|set) [the|] (map|basemap|background|map style) to (satellite|dark|street|streets|terrain|hybrid)
+basemap: (satellite|dark|terrain|street|hybrid) (view|map|imagery|naqsha|wala map) (lagao|karo|dikhao|please|)
+preset: (clear|reset|clean|empty|remove) (the map|all layers|everything|map|every layer)
+preset: (sab|saari|sari) (layers|cheezein|cheezen) (band karo|hata do|saaf karo|khatam)
+preset: (aviation|maritime|hazards|space|weather|essentials) (preset|mode|layers|view)
+preset: (نقشہ صاف کرو|سب بند کرو|سب ہٹا دو)
+share: (share|copy|send|give me) (this|the|a) (view|link|map|url|page) [with someone|to whatsapp|]
+share: (link|map|ye view) (copy karo|share karo|bhejo|do|bhejna hai|dost ko bhejna hai)
+share: (لنک|یہ نقشہ) (کاپی کرو|شیئر کرو|بھیجو)
+report: (make|create|write|generate|prepare|print) (a|the) (report|situation report|sitrep|pdf|briefing document) [on {p}|for {p}|about {p}|]
+report: {p} (ki|par|ka) (report|sitrep|pdf report) (banao|bana do|tayyar karo|chahiye|nikalo)
+report: {pu} (کی رپورٹ|پر رپورٹ) (بناؤ|بنا دو|تیار کرو)
+export: (download|export|save|get) (the|this|) (data|csv|geojson|table|raw data|quake data|aircraft data|excel file) [as csv|as a file|]
+export: (data|csv|excel|file) (download karo|nikalo|save karo|export karo|chahiye|mein do)
+export: (ڈیٹا|فائل) (ڈاؤن لوڈ کرو|محفوظ کرو|نکالو)
+addRule: (alert|notify|tell|warn|message|text|inform) me (if|when|whenever|as soon as) (there is|) (an earthquake|a quake|a storm|a flood|a cyclone|shaking|any disaster) (near|in|hits|within 200 km of) {p}
+addRule: (set|create|make|add) (an|a) (alert|alarm|warning|notification) for (earthquakes|quakes|storms|floods|emergencies|disasters) (near|in|above {d} in) {p}
+addRule: (jab|agar|jaise hi) {p} (mein|me|ke paas|ke qareeb) (zalzala|toofan|sailab|koi khatra|barish) (aaye|aye|ho) (to|tou|) (mujhe|humein) (batana|bata dena|alert karna|khabar karna|inform karna|message karna)
+addRule: (mujhe|humein) (alert|khabar|notification) (chahiye|bhejna|do|karna) (jab|agar) [{p} mein|] (zalzala|quake {d} se bara|toofan|sailab) (aaye|ho)
+addRule: (مجھے|ہمیں) (بتانا|خبردار کرنا|اطلاع دینا|بتا دینا) (اگر|جب) {pu} میں (زلزلہ|طوفان|سیلاب) آئے
+addRule: (اگر|جب) {pu} میں (زلزلہ|طوفان) آئے تو مجھے (بتانا|اطلاع دینا)
+addRule: (notify|alert) me (when|if) (the news mentions|a headline says|an article mentions) (flood|NED university|dollar|strike|{p})
+addRule: (notify|tell|alert) me (if|when) (a plane|an aircraft|a flight) (is hijacked|declares emergency|squawks 7700|has an emergency)
+rules: (show|list|what are|see|view|which) (my|the|all my|are my) (alerts|rules|notifications|warnings) [set up|active|]
+rules: (mere|meri|mery) (alerts|alert|rules|notifications) (dikhao|batao|kya hain|konse hain|ki list)
+rules: (میرے|سارے) الرٹ (دکھاؤ|کون سے ہیں|بتاؤ)
+clearRules: (delete|remove|cancel|clear|stop|turn off) (all|my|every|the) [my|] (alerts|alert|rules|notifications|warnings)
+clearRules: (mere|saare|sare|tamam) (alert|alerts|rules|notifications) (hatao|hata do|band karo|khatam karo|delete karo|mita do)
+clearRules: (سارے|تمام|میرے) الرٹ (بند کرو|ہٹا دو|ختم کرو)
+addPlace: (save|add|remember|mark|set|store) {p} as (my home|home|my office|office|school|my village|mom's house|favourite)
+addPlace: {p} (ko|) (mera ghar|home|daftar|office|mera shehar) (bana do|save karo|set karo|rakh lo|laga do|yaad rakho|mehfooz karo)
+addPlace: (my home|my house|home|my office|mera ghar|mera daftar|i live) (is|is in|hai|in|) {p} [remember it|save it|mein|mein hai|]
+addPlace: {pu} کو (میرا گھر|گھر|دفتر) (محفوظ کرو|بناؤ|سیٹ کرو|یاد رکھو)
+addPlace: (add|save) (a|this|new) (place|location|spot) [here|{p}|]
+removePlace: (delete|remove|forget|erase) (my home|home|my office|office|this place|the saved place|{p} from my places)
+removePlace: (ghar|office|daftar|meri jagah|{p} wali jagah) (hata do|delete karo|mita do|hatao|nikal do)
+removePlace: (میرا گھر|دفتر|یہ جگہ) (ہٹا دو|مٹا دو|ڈیلیٹ کرو)
+myPlaces: (show|list|open|see|check) (my|all my|the) (places|saved places|locations|saved locations)
+myPlaces: (meri|mere) (jagahen|jagah|jaghain|places|saved places) (dikhao|batao|ki list|check karo)
+myPlaces: (میری جگہیں|میرے مقامات) (دکھاؤ|بتاؤ)
+emergency: (what is|give me|tell me) the (emergency|police|fire brigade|ambulance|rescue|helpline) number [in {p}|here|]
+emergency: (police|ambulance|rescue|fire brigade|edhi|1122|15|madad) (ka|ko|) (number|call|kaise bulaun|bulao|chahiye) [do|batao|kya hai|]
+emergency: (who do i call|how do i call|i need) (in an emergency|the police|an ambulance|rescue|help urgently)
+emergency: (پولیس|ایمبولینس|ریسکیو|مدد) (کا نمبر|بلاؤ|چاہیے)
+hello: (hi|hello|hey|salam|salaam|assalam o alaikum|aoa|good morning|good evening|helo|hy|asalam alaikum) [there|nigehban|bhai|dost|everyone|]
+hello: (السلام علیکم|سلام|ہیلو|آداب) [نگہبان|بھائی|]
+hello: (kaise ho|kya haal hai|how are you|how is it going|kaisay hain aap)
+thanks: (thanks|thank you|thankyou|thx|shukriya|bahut shukriya|bohot shukria|jazakallah|meherbani|much appreciated|great job|well done|zabardast) [so much|a lot|bhai|yar|nigehban|]
+thanks: (شکریہ|بہت شکریہ|جزاک اللہ|مہربانی|زبردست)
+help: (what|which things|how much) can (you|this|this app|nigehban) (do|help with|show me)
+help: (help|help me|madad|madad karo|guide me|instructions|how does this work|how to use this|show me examples|commands)
+help: (tum|aap|ye app|nigehban) (kya|kya kya|kaise) (kar sakte ho|kar sakti hai|kaam karti hai|kar sakte hain|hai)
+help: (who are you|what is this|what is nigehban|introduce yourself|tum kaun ho|aap kaun hain|ye kya hai)
+help: (آپ|تم|یہ) (کیا کر سکتے ہیں|کیا کر سکتے ہو|کون ہو|کیسے کام کرتا ہے)
+quiet: (stop talking|be quiet|shut up|silence|mute|stop speaking|enough|quiet please|stop reading)
+quiet: (chup|chup ho jao|khamosh|bas karo|bolna band karo|awaz band karo|chup raho)
+quiet: (خاموش|چپ ہو جاؤ|بس کرو|آواز بند کرو)
+unknown: (write|compose) (a|an|my) (essay|email|story|letter|song|speech|cv|code|python script) [for me|about my school|to my boss|]
+unknown: (recommend|suggest|play|find) (a|some|me a|good) (movie|song|book|restaurant|recipe|game|gift|hotel|naat|drama)
+unknown: (mujhe|) (gana|qawwali|naat|movie|drama|cricket|ludo) (sunao|chalao|lagao|khelna hai|dekhna hai)
+unknown: (kal|aaj|subah) (mujhe|) (jaga dena|uthana|exam hai|meeting yaad dilana|class hai|dawai yaad dilana)
+unknown: (solve|calculate|what is) (this equation|2 plus 2|the square root of 81|my homework|15 percent of 200|the derivative)
+unknown: (mera|meri|mere) (exam|assignment|shadi|dil|bukhar|sar dard|mobile|laptop) (kaisa hoga|bana do|kab hogi|toot gaya|ho raha hai|kharab hai|theek karo)
+unknown: (khana|biryani|chai|pizza|burger|karahi) (order karo|kaise banate hain|banana sikhao|khana hai|bhejo)
+unknown: (i am|i feel|main|mujhe) (bored|sad|tired|udaas hun|bhook lagi hai|bore ho raha hun|neend aa rahi hai|lonely)
+unknown: (who won|score of|kaun jeeta) (the match|cricket|the world cup|psl final|kal ka match|football)
+unknown: (translate|spell|define|meaning of) (this sentence|love|democracy|beautiful in french|to urdu)
+unknown: (call|text|email|message) (my mother|ali|my boss|ammi|the office|sir) [now|please|]
+unknown: (مجھے|میرے لیے) (گانا سناؤ|کھانا منگواؤ|لطیفہ سناؤ|نظم لکھو|یاد دلانا کل امتحان ہے|بھوک لگی ہے)
+unknown: (asdf|blah blah|hmm|ok|acha|theek hai|haan|nahi|test test|qwerty|lol|yes|no)
+unknown: (book|buy|order) (a ticket|a flight ticket|shoes|a hotel room|a cab|a mobile|train tickets) [for tomorrow|to {p}|online|]
+unknown: (turn on|turn off|dim|switch off) the (lights|fan|ac|tv|heater|kitchen light|bedroom lamp)
+t_risk: (is it safe|is it a good idea|is it wise|how risky is it) to (buy|build|live in|rent|invest in) (a house|land|a plot|property|a home|an apartment|a factory) (in|near) {p}
+t_risk: (natural hazard|hazard|disaster|property|climate|earthquake|flood) (risk|risks|report|profile|assessment) (for|of|in) {p}
+t_risk: (what are the|tell me the|list the) (long term|natural|biggest|main) (dangers|risks|hazards|threats) (of|in|for|at) {p}
+t_risk: (chance|probability|odds) of (a strong|a big|a major|an) (earthquake|quake|flood|cyclone) in {p} (in the next|over the next|within) (10|20|30|50) years
+t_risk: {p} (mein|me) (ghar|zameen|plot|makaan|factory) (lena|kharidna|banana|lena chahiye|lun|banaun) (safe hai|theek hai|kaisa hai|theek rahega|khatarnak hai|chahiye)
+t_risk: {p} (ke|mein) (qudrati|bare|sab se bare|lambe arse ke) (khatre|khatrat) (kya hain|batao|kaun se hain)
+t_risk: {pu} میں (گھر|زمین|پلاٹ|مکان) (لینا|خریدنا|بنانا) (محفوظ ہے|ٹھیک ہے|کیسا ہے|چاہیے)
+t_scam: (is this|is that|check if this is|could this be) (a scam|fake|fraud|phishing|a fraud message|genuine|real or fake)
+t_scam: (check|scan|look at|verify) this (message|sms|text|link|url|whatsapp message|email|website link) [for fraud|please|for me|]
+t_scam: i (got|received|have) (a message|an sms|a text|a whatsapp|an email|a call) (from my bank|about a prize|about a parcel|asking for my pin|asking for otp|from bisp|saying my account is blocked)
+t_scam: (ye|yeh|is) (message|sms|link|call|msg) (fraud|scam|fake|asli|jhoota|dhoka|naqli) (hai|hai kya|to nahi|ya asli|lagta hai)
+t_scam: (mujhe|ammi ko|abbu ko|mere paas) (message|sms|link|msg) (aaya hai|mila hai) (check karo|kya karun|bank ka|inaam ka|paise ka)
+t_scam: (یہ|اس) (پیغام|میسج|لنک|ایس ایم ایس) (فراڈ|دھوکا|جعلی|اصلی) (ہے|تو نہیں|ہے یا نہیں|چیک کرو)
+t_rumour: (is it true|is this true|is it right|true or false|is it real) that (an earthquake|a flood|a cyclone|a dam break|a fire|war|the internet shutdown) (is coming|hit|happened|will hit) [{p}|]
+t_rumour: (fact check|verify|check|debunk) (this|the) (news|rumour|rumor|claim|forward|whatsapp forward|story|post)
+t_rumour: (someone|people|a message|my uncle|facebook) (says|say|said|claims) (a big earthquake|a flood|a storm|there will be a quake|{p} was hit)
+t_rumour: (kya|kia) (ye|yeh) (khabar|baat|news|afwah) (sach|sahi|jhooti|theek|durust) hai
+t_rumour: (sach hai|suna hai|log kehte hain|whatsapp par aaya hai) ke {p} (mein|me) (zalzala|sailab|toofan|aag|dhamaka) (aane wala hai|aayega|aaya hai|hua hai)
+t_rumour: کیا یہ (خبر|بات|افواہ) (سچ|سچی|صحیح|جھوٹی) ہے [کہ {pu} میں زلزلہ آنے والا ہے|]
+t_outside: (is it healthy|is it good|is it ok|is it safe) (to be outside|to go for a walk|for children to play outside|to jog outside|to sit in the sun) [in {p}|today|now|]
+t_outside: (uv index|sun strength|sunburn risk|how strong is the sun|dengue risk|mosquito risk) (in {p}|today|tomorrow|in {p} today|)
+t_outside: (asthma|allergy|children|kids|baby|old people) (outside|outdoors|in the park) (today|this afternoon|in {p}) (ok|safe|)
+t_outside: (bachay|bachon ko|buzurg|main) (bahar|park mein) (khel sakte hain|ja sakte hain|le jaun|nikal sakta hun) [aaj|{p} mein|]
+t_outside: (dhoop|suraj|machhar|dengue) (kitni tez|ka khatra|kitna) (hai|hai aaj|{p} mein)
+t_outside: (کیا|) (بچے|بزرگ) (باہر|پارک میں) (جا سکتے ہیں|کھیل سکتے ہیں)
+t_guide: what (should i|do i|to) do (in|during|if there is|after|when there is) (an earthquake|a flood|a fire|a cyclone|heatstroke|a burn|an electric shock|a snake bite)
+t_guide: (first aid|emergency steps|help|treatment) for (bleeding|burns|choking|heatstroke|snake bite|cpr|electric shock|unconscious person)
+t_guide: (someone|my child|my mother|he|she|a man) (is choking|is bleeding|fainted from heat|got burned|got an electric shock|stopped breathing|was bitten by a snake|is unconscious)
+t_guide: (saanp ne kaat liya|khoon nahi ruk raha|current lag gaya|jal gaya|behosh ho gaya|saans nahi aa rahi|gale mein phans gaya) (kya karun|kya karein|madad karo|)
+t_guide: (zalzala|sailab|aag|toofan) (aaye|lag jaye|aa jaye) (to|tou) (kya karna chahiye|kya karun|kya karein)
+t_guide: (سانپ نے کاٹ لیا|جل گیا|خون نہیں رک رہا|کرنٹ لگ گیا|بے ہوش ہو گیا) (کیا کروں|کیا کریں|مدد)
+t_water: (when|how much|how often) (should i|do i need to|to) (irrigate|water) (my|the) (wheat|cotton|rice|maize|sugarcane|potato|onion|citrus|crop|field|lawn) [in {p}|now|]
+t_water: (irrigation|watering) (schedule|time|plan|advice|need) for (wheat|cotton|rice|maize|sugarcane|tomato|crop) [in {p}|]
+t_water: (gandum|kapas|chawal|makai|ganna|aloo|pyaz|fasal|khet|bagh) (ko|mein) (pani|paani) (kab|kitna|kitni der) (dun|dein|lagana hai|lagaun|dena chahiye)
+t_water: (agla|dusra|teesra) (pani|paani) (kab|kab dun|kab lagega) [gandum ko|fasal ko|]
+t_water: (tubewell|motor|pump) (kitne ghante|kitni der) (chalaun|chalana hai) [fasal ke liye|]
+t_water: (گندم|کپاس|چاول|مکئی|گنے|فصل) کو (پانی) (کب|کتنا) (دوں|دیں|لگانا ہے)
+t_spray: (when|what time|which day) (can i|should i|to|is best to) (spray|apply pesticide|apply herbicide|use fungicide) (my crop|my field|cotton|wheat|) [in {p}|]
+t_spray: (spray|spraying) (window|conditions|weather|time|forecast) (in {p}|today|tomorrow|this week|)
+t_spray: (spray|dawai|dawa|zeher) (kab|kis waqt|kis din) (karun|karein|karna chahiye|maarun|chirkun) [fasal par|kapas par|]
+t_spray: (aaj|kal) (spray|dawai) (karna theek hai|kar sakta hun|karun ya nahi)
+t_spray: (سپرے|اسپرے|دوا) (کب|کس وقت) (کروں|کریں|کرنا چاہیے)
+t_cropweather: (will|is) (frost|cold|heat|the weather) (damage|hurt|harm|kill|bad for) my (wheat|potatoes|crop|tomatoes|mango|cotton|rice)
+t_cropweather: (risk|chance|danger) of (rust|blight|blast|mildew|frost|fungus|disease) (in|on|for) (wheat|potato|tomato|rice|grapes|my crop) [in {p}|]
+t_cropweather: (growing degree days|crop weather|crop disease forecast|frost warning for my crop) [for {p}|]
+t_cropweather: (gandum|aloo|tamatar|fasal|chawal) (ko|mein) (kungi|rust|jhulsa|bimari|pala|garmi) (lagne ka khatra|lagegi kya|ka khatra hai|lag sakti hai)
+t_cropweather: (mausam|garmi|sardi) (fasal|gandum|sabzi) (ke liye|ko) (kaisa hai|theek hai|nuqsan degi)
+t_cropweather: (گندم|آلو|ٹماٹر|فصل) کو (کنگی|جھلساؤ|بیماری|پالے|گرمی) (کا خطرہ|لگے گی|لگ سکتی ہے)
+t_field: (crop health|ndvi|vegetation|greenness|satellite picture|satellite image) (of|for) my (field|farm|land|crop) [in {p}|]
+t_field: (how is|check|monitor|scan) my (field|farm|crop) (from space|by satellite|with satellite|)
+t_field: (satellite|khala) se (mera khet|meri fasal|meri zameen) (dikhao|check karo|kaisi hai|dekhni hai)
+t_field: (khet|fasal) (ka|ki) (kaunsa hissa|kaunsi jagah) (kamzor|sookha|kharab) hai
+t_field: (میرا کھیت|میری فصل) (سیٹلائٹ سے|خلا سے) (دکھاؤ|چیک کرو|کیسی ہے)
+t_drought: (is there|are we in|how bad is) (a drought|the drought|drought) (in|at|near) {p}
+t_drought: (rainfall|rain) (compared to|against|versus) (normal|average|last years) (in|for) {p}
+t_drought: {p} (mein|me) (khushk sali|sookha|qahat|barish ki kami) (hai|hai kya|chal rahi hai)
+t_drought: (is saal|is mausam|pichle mahine) {p} (mein|me) barish (kam|zyada|mamool se kam) (hui|hui hai)
+t_drought: {pu} میں (خشک سالی|سوکھا|بارش کم) (ہے|ہوئی|چل رہی ہے)
+t_cattle: (heat stress|too hot|heat danger) for (cows|buffaloes|cattle|livestock|animals|goats|dairy) [in {p}|today|]
+t_cattle: (will|why did) (milk|milk yield|production) (drop|fall|go down) (in this heat|because of heat|this week)
+t_cattle: (bhains|gaye|janwar|maweshi|bakri|bhainson|gayon) (ko|ke liye) (garmi|loo|garmi ka khatra) (lag rahi hai|hai kya|se kaise bachaun|zyada hai)
+t_cattle: (doodh|milk) (kam|ghat) (ho raha hai|ho jayega|gaya) garmi se
+t_cattle: (بھینس|گائے|جانوروں|مویشیوں) کو گرمی (لگ رہی ہے|کا خطرہ|سے کیسے بچائیں)
+t_solar: how (much|many units|much electricity|much power) (will|would|can) (a|my|) {d} kw (solar|solar system|panels) (make|give|produce|generate) [in {p}|]
+t_solar: (solar|solar panel|rooftop solar|pv) (output|yield|calculator|estimate|payback|production|potential) (in|for|at) {p}
+t_solar: (is solar worth it|should i install solar|how many panels do i need|solar for my house) [in {p}|]
+t_solar: {d} (kw|kilowatt) (ka|ke|) solar (kitne unit|kitni bijli) (dega|banayega|deta hai) [{p} mein|]
+t_solar: (solar|solar panel|solar system) (lagana|lagwana) (chahiye|theek hai|faida mand hai|kitne mein paisay poore)
+t_solar: (سولر|شمسی) (پینل|سسٹم|) (کتنی بجلی|کتنے یونٹ) (دے گا|بنائے گا) [{pu} میں|]
+t_backup: (what|which) (size|kind of|) (battery|inverter|ups) (do i need|should i buy|is enough) [for my house|for load shedding|for {d} hours|]
+t_backup: (battery|inverter|ups) (size|sizing|calculator|capacity) (for|to run) (fans|a fridge|lights|my house|load shedding)
+t_backup: (load shedding|bijli jane) (ke liye|par) (kaunsi battery|kitni battery|kaunsa ups|kaunsa inverter) (lun|chahiye|theek hai)
+t_backup: (ups|inverter|battery) (kitne watt|kitne ampere|kitna bara) (ka|ki) (chahiye|lun)
+t_backup: (لوڈ شیڈنگ|گھر) کے لیے (کون سی بیٹری|کون سا یو پی ایس|کتنی بیٹری) (لوں|چاہیے)
+t_boat: (is it safe|can i|can we|should we) (to go|go) (to sea|fishing|out on the boat|swimming|sailing|out on the water) (at|from|near|in) {p} [today|tomorrow|]
+t_boat: (tide|tides|high tide|low tide|wave height|waves|sea conditions|marine forecast|swell) (at|in|for|near) {p} [today|tomorrow|]
+t_boat: (samandar|sea) (kaisa hai|mein lehrein|ki halat|mein jana theek hai) [{p} mein|aaj|kal|]
+t_boat: (machhli|machli|shikar) (pakarne|ke liye) (samandar|kashti) (ja sakte hain|kab jayein|jana theek hai)
+t_boat: (سمندر|لہریں|مد و جزر) (کیسا ہے|کتنی اونچی ہیں|کب ہے|میں جانا محفوظ ہے)
+t_tsunami: (will|could|can|did) (this|the|a|that) (earthquake|quake|m{d} quake) (cause|make|trigger|create|bring) a tsunami [near {p}|]
+t_tsunami: (tsunami) (risk|chance|arrival time|warning|danger|map|travel time) (for|in|at|near) {p}
+t_tsunami: (tsunami|sunami) (kab|kitni der mein) (aayegi|pohanchegi|aa sakti hai) [{p}|]
+t_tsunami: (kya|) (zalzale|is zalzale) se (tsunami|sunami) (aa sakti hai|ka khatra hai|aayegi)
+t_tsunami: (سونامی|سمندری طوفانی لہر) (کا خطرہ|کب پہنچے گی|آ سکتی ہے) [{pu} میں|]
+t_ships: (what are|how many|which) ships (doing|are|) (near|at|in|off|around) {p} [doing|waiting|anchored|]
+t_ships: (port|harbour|harbor) (congestion|queue|traffic|activity|delay) (at|in|of) {p}
+t_ships: (illegal fishing|fishing vessels|ships meeting at sea|ship to ship transfer|drifting ships) (near|off|in) {p}
+t_ships: {p} (ki bandargah|port|ke samandar) (par|mein) (kitne jahaz|kaun se jahaz|jahaz kya kar rahe) (hain|khare hain|)
+t_ships: (بندرگاہ|سمندر) (پر|میں) (کتنے جہاز|جہاز کیا کر رہے) ہیں
+t_drone: (can i|is it safe to|should i|good time to) fly (my|a|the) (drone|uav|quadcopter|dji|mini) (in|at|near|over) {p} [today|now|tomorrow|]
+t_drone: drone (weather|forecast|conditions|flying|flight) (in|for|at) {p}
+t_drone: (drone) (ura sakta hun|urana theek hai|kab uraun|ura sakte hain) [aaj|{p} mein|kal|]
+t_drone: (ڈرون) (اڑا سکتے ہیں|اڑانا ٹھیک ہے|کب اڑاؤں)
+t_airport: (metar|taf|airport weather|runway visibility|aviation weather) (for|at|of|in) {p}
+t_airport: (will my flight be|are flights|is my flight) (delayed|cancelled|on time) (at|from|in) {p} [airport|because of fog|]
+t_airport: {p} (airport|hawai adda) (par|ka|ki) (mausam|dhund|parwaz|flights) (kaisa hai|late hain|hai kya|chal rahi hain)
+t_airport: {pu} ایئرپورٹ (پر دھند ہے|کا موسم|کی پروازیں) [کیسا ہے|]
+t_overhead: (what|which) (plane|aircraft|helicopter|flight|jet) (is|was|just flew|is flying) (over|above) (me|my house|my home|{p}|us)
+t_overhead: (what is that|what is the) (plane|helicopter|noise|aircraft) (above|over|in the sky) [me|my house|]
+t_overhead: (mere|hamare) (ghar|sar|ilaqay) ke upar (kaunsa jahaz|kaun sa helicopter|kya) (hai|ur raha hai|guzra)
+t_overhead: (گھر|سر) کے اوپر (کون سا جہاز|ہیلی کاپٹر) (اڑ رہا ہے|ہے)
+t_heatwork: (is it too hot|is it safe) (to work|for workers|for labour|to train|to play cricket|for sports|for practice) (outside|outdoors|) (in {p}|today|now|)
+t_heatwork: (wbgt|heat stress index|wet bulb globe|heat index for work|work and rest|rest breaks) (in|for|at) {p}
+t_heatwork: (mazdoor|labour|workers|team|khilari) (ko|ke liye|kab) (garmi mein kaam|dhoop mein kaam|kaam karna|practice) (theek hai|khatarnak hai|kab karein|rokna chahiye)
+t_heatwork: (مزدوروں|کھلاڑیوں) کے لیے (گرمی میں کام|کھیل) (خطرناک ہے|ٹھیک ہے)
+t_window: (best|good|right) (time|day|days) (to|for) (pour concrete|paint|painting|a barbecue|a picnic|harvest|dry clothes|do laundry|crane work|roofing|an outdoor event|a run|cycling) [in {p}|this week|]
+t_window: when (should i|can i|to) (pour the concrete|paint the house|harvest|hold the event|dry the crop|go running|wash clothes|do the roof) [in {p}|]
+t_window: (lenter|concrete|paint|rang|katai|shadi ka function|kapray sukhane|daurne) (ke liye|kab) (acha din|acha waqt|dalun|karun|theek din) [kaunsa hai|batao|]
+t_window: (لینٹر|پینٹ|کٹائی|تقریب) (کب|کے لیے کون سا دن) (کروں|اچھا ہے|ڈالوں)
+t_date: (what is the|how is the|what will the) weather (usually|normally|typically) (like|be like) in {p} (in|on|around) (march|june|15 december|10 october|april|july|new year)
+t_date: (chance of rain|average weather|historical weather|typical temperature) (on|in|for) {p} (on|in|around) (20 march|5 may|november|august 14|february)
+t_date: (wedding|event|match|trip) on (12 march|3 december|20 april|7 october) in {p} (will it rain|how is the weather usually|chance of rain)
+t_date: {p} (mein|me) (december|march|15 april|june|shadi ki tareekh) (ko|mein) (aam tor par|usually|mausam) (kaisa hota hai|barish hoti hai|kitni garmi hoti hai)
+t_date: {pu} میں (دسمبر|مارچ|جون) میں (عام طور پر موسم|بارش) (کیسا ہوتا ہے|ہوتی ہے)
+t_trip: (driving|road trip|travelling by car|going by road|drive|bus) from {p} to {p} [tonight|tomorrow|now|is it safe|weather on the way|]
+t_trip: (weather|fog|road conditions|conditions) (on the road|on the way|on the motorway|along the route) (from|between) {p} (to|and) {p}
+t_trip: {p} se {p} (safar|gari mein jana|by road|jana hai|motorway par) (theek hai|kaisa rahega|mausam|dhund hai kya|)
+t_trip: (motorway|m2|raste|road) (par|mein) (dhund|fog|barish) (hai|hai kya|kahan hai)
+t_trip: {pu} سے {pu} (کا سفر|سڑک کے راستے|جانا) (کیسا رہے گا|محفوظ ہے|ٹھیک ہے)
+t_country: (travel advice|travel advisory|travel warning|embassy advice|government advice) (for|on|about) {p}
+t_country: (is it safe|should i|can tourists) (to travel to|travel to|to visit|visit) {p} [as a tourist|according to the embassy|with a uk passport|on holiday|]
+t_country: {p} (ka|ke liye) (travel advisory|safri hidayat|safar ki hidayat|safar mana) (kya hai|batao|hai kya)
+t_country: {pu} (کے سفر|جانے) (کی ہدایات|کے بارے میں حکومت کیا کہتی ہے|پر پابندی)
+t_sites: (check|monitor|watch|screen) (all|) (my|our) (branches|offices|suppliers|stores|warehouses|sites|locations|employees|camps) [for hazards|for risk|]
+t_sites: (which|are any) of (my|our) (branches|suppliers|stores|offices|sites|staff) (are affected|in danger|at risk|safe)
+t_sites: (supply chain|business continuity|bulk|csv) (risk check|monitoring|of places|locations check)
+t_sites: (meri|hamari|sab) (branches|dukanein|factories|offices|jagahein) (check karo|mehfooz hain|theek hain|mein kaun khatre mein hai)
+t_sites: (میری|ہماری) (شاخیں|برانچیں|دکانیں|فیکٹریاں) (چیک کرو|محفوظ ہیں)
+t_evidence: (what was the weather|how much rain fell|how strong was the wind|was there a storm|was there an earthquake) (in|at) {p} on (5 july 2021|12 march 2023|24 august|3 may 2019|2020-08-27)
+t_evidence: (weather|rain|storm|hail|earthquake) (record|evidence|proof|report|history) (for|of) (an insurance claim|court|a claim|that day|10 june 2022)
+t_evidence: {p} mein (12 july 2022|3 june|27 august 2020|us din) ko (kitni barish hui|mausam kaisa tha|toofan aaya tha|zalzala aaya tha)
+t_evidence: (insurance|bima) (claim|ke liye) (mausam|barish) ka (saboot|record) (chahiye|do)
+t_evidence: {pu} میں اس دن (کتنی بارش ہوئی|موسم کیسا تھا|زلزلہ آیا تھا)
+t_people: (how many people|what population|how many humans) (live|lives|are) (within {d}0 km of|around|near|in the area of) {p}
+t_people: (population) (within|near|around|density of|in a radius of 50 km of) {p}
+t_people: {p} ke (50|20|100) (km|kilometer) (mein|ke andar) kitne log (rehte hain|hain)
+t_people: {pu} کے (آس پاس|پچاس کلومیٹر میں) کتنے لوگ (رہتے ہیں|ہیں)
+t_internet: (is|are) (the internet|internet|mobile data|whatsapp|the network) (down|cut|blocked|shut down|off|slow) in {p}
+t_internet: (internet|network) (outage|shutdown|blackout|cut|disruption) (in {p}|now|worldwide|today)
+t_internet: {p} mein (internet|net|data) (band|bandh|kharab|slow) (hai|hai kya|ho gaya)
+t_internet: {pu} میں انٹرنیٹ (بند ہے|کیوں بند ہے|نہیں چل رہا)
+t_tuned: (which|what) (weather model|forecast|weather app) is (best|most accurate|right|better) (for|in) {p}
+t_tuned: (forecast accuracy|model comparison|ecmwf or gfs|best forecast|tuned forecast) (for|in) {p}
+t_tuned: (kaunsa|kaunsi) (mausam ka model|weather app|forecast) (sahi|behtar|sab se acha) hai [{p} ke liye|]
+t_tuned: (کون سا|کون سی) موسم کی پیش گوئی (درست|بہتر|صحیح) ہے
+t_signals: (what is|which stories are|what news is) (breaking|spreading|developing|trending|just starting) (now|right now|in the world|)
+t_signals: (early signals|early warning|breaking events|news alerts|emerging events) (from news|worldwide|now|)
+t_signals: (kya|kaunsi) (nayi khabar|khabrein|baat) (phail rahi hai|breaking hai|viral hai|shuru ho rahi hai)
+t_signals: (کون سی خبر|کیا) (پھیل رہی ہے|بریکنگ ہے)
+t_shadow: when was (this|the) (photo|picture|video|image) (taken|filmed|shot) [from the shadow|]
+t_shadow: (sun angle|sun position|shadow length|shadow direction|sun direction) (in|at) {p} (at 3 pm|on 5 june|at noon|today|)
+t_shadow: (verify|check|geolocate) (this|the) (photo|video|picture) (by shadow|with the sun|by sun angle|time)
+t_shadow: (saye|shadow|dhoop) se (tasveer|video|photo) (ka waqt|kab li gayi) (batao|pata karo|)
+t_shadow: (تصویر|ویڈیو) (کب لی گئی|کا وقت سائے سے)
+t_satellite: (before and after|compare|old and new) (satellite|) (images|pictures|photos|view) (of|for) {p}
+t_satellite: (how did|how has) {p} (change|changed|look) (since 2010|after the flood|over the years|before the war)
+t_satellite: (satellite picture|satellite image|nasa image) of {p} (yesterday|last week|on 5 august|before the flood)
+t_satellite: {p} (ki) (pehle aur ab|purani aur nayi|sailab se pehle) (tasveer|satellite tasveer) (dikhao|)
+t_satellite: {pu} کی (پہلے اور بعد کی|پرانی) (تصویر|سیٹلائٹ تصویر) (دکھاؤ|)
+t_prayer: (prayer times|namaz times|salah times|fajr time|isha time|maghrib time|asr time|iftar time|sehri time) (in|for|at) {p} [today|tomorrow|]
+t_prayer: (qibla|kibla) (direction|) (from|in|for) {p}
+t_prayer: {p} (mein|me|ki) (namaz|fajr|zuhr|asr|maghrib|isha|iftar|sehri|azan) (ka waqt|kab hai|ke auqat|kitne baje) [hai|batao|]
+t_prayer: (qibla|qibla ka rukh) (kis taraf|kidhar|kahan) hai [{p} se|]
+t_prayer: {pu} میں (نماز|فجر|عصر|مغرب|عشاء|افطار) (کا وقت|کے اوقات|کب ہے)
+t_moon: (will|can) the (new moon|crescent|eid moon|ramadan moon|hilal) (be seen|be visible|be sighted) (in|from) {p} [tonight|tomorrow|]
+t_moon: (when is|when will|what date is) (ramadan|eid|eid ul fitr|eid ul adha|muharram|shawwal|the islamic month) [in {p}|this year|2027|]
+t_moon: (eid|ramzan|ramadan) ka chand (kab|kahan) (nazar aayega|dikhega|hoga)
+t_moon: (chand) (nazar aayega|dikhega|ho gaya|kab niklega) [kya|{p} mein|aaj|kal|]
+t_moon: (عید|رمضان|شوال) کا چاند (کب نظر آئے گا|نظر آئے گا|ہو گیا)
+t_tonight: (what|which) (planets|stars|constellations|objects) (can i see|are visible|are up) (tonight|now|this evening) (in|from|) {p}
+t_tonight: (stargazing|night sky|meteor shower|next eclipse|solar eclipse|lunar eclipse|milky way) (tonight|in {p}|from {p}|when|)
+t_tonight: (aaj raat|raat ko) (aasman|sitare|sayyare|tare) (kya|kaise|kaun se) (nazar aayenge|dikhenge|dekh sakte hain)
+t_tonight: (suraj|chand) grahan (kab|kab hai|kab lagega|{p} mein kab)
+t_tonight: (آج رات|رات کو) (ستارے|سیارے|آسمان) (نظر آئیں گے|کیسا ہوگا)
+t_connect: (send|forward|push|connect|post) (alerts|warnings|notifications|this) (to|with) (telegram|discord|slack|my server|a webhook|whatsapp group|home assistant)
+t_connect: (telegram|discord|slack|webhook) (bot|integration|alerts|setup|connection)
+t_connect: (telegram|discord|slack) (par|pe|mein) (alert|khabar|message) (bhejo|chahiye|kaise aayega|laga do)
+t_developer: (do you have|is there|show me|where is) (an api|the api|a rss feed|api documentation|a widget|geojson)
+t_developer: (embed|put|add) (this|the map|the list|nigehban) (on|in|into) my (website|blog|app|page)
+t_developer: (api|rss|json|geojson|widget) (chahiye|kaise istemal karun|ka link do)
+weather: (loo|garam hawa|luu) (chal rahi|chalti|chale gi) (hai|hai kya|kal|aaj) [{p} mein|{p} me|]
+weather: [is it|will it be|is there] (foggy|smoggy|windy|humid|hot|cold|rainy) (in|at|over) {p} [tonight|today|tomorrow|now|this evening|]
+weather: {p} (mein|me) (dhund|kohra|loo|sardi|garmi|andhi|badal) (hai|hai kya|hogi|chaye rahein ge|kitni hai)
+weather: (temperature|humidity|wind speed|rain) (in|at) {p} (right now|tonight|this weekend|tomorrow)
+weather: {pu} میں (دھند|لو|سردی|گرمی|بادل|آندھی) (ہے کیا|ہوگی|کتنی ہے|چل رہی ہے)
+gps: (which|what) (areas|regions|countries|places) have (bad|weak|jammed|no) (gps|satellite navigation|navigation signals) [today|now|]
+gps: (satellite navigation|satnav|location) (is|) (failing|dead|wrong|off|unreliable) (near|in|over|around) {p}
+gps: (map app|google maps|my phone) (shows|thinks) (i am|me) (in another country|at an airport|in the wrong place) [why|]
+share: (ye|yeh|is|iska) (link|view|map|naqsha) (whatsapp|dost ko|kisi ko|bhai ko) (karna|bhejna|share karna|dena) (hai|hai yaar|chahta hoon)
+share: (send|forward) (this map|this view|what i see) to (my friend|whatsapp|someone|my brother)
+share: (copy|get) the (link|address|url) [of this map|of this view|to send|]
+passes: (space station|iss|starlink train|hubble) (visible|passing|overhead|crossing) [from|over|] {p} (tonight|tomorrow|this evening|when)
+passes: (is|will) (the space station|iss|starlink) (be|) (visible|seen) (from|in) {p} [tonight|tomorrow|]
+passes: (aaj raat|kal shaam) (space station|iss|starlink) (dekh sakte hain|nazar aayega|dikhega) [{p} se|]
+quakes: (biggest|strongest|largest) (shake|jolt|tremor|quake) (of|in) the (last|past) (few days|week|day|24 hours)
+quakes: [any|] (tremors|jolts|shaking|quakes) (reported|recorded|felt) (near|in|around) {p}
+quakes: {p} (mein|me) (zalzale|zalzaly|zalzala|zilzila) (ki|ka) (kia|kya) (khabar|update|haal) [hai|]
+quakes: list [the|] (quakes|earthquakes|tremors) (from|of) (today|yesterday|this week)
+disasters: (kya|) {p} (mein|me) (sailab|baarh|aag|toofan) (ka khatra|aya|aa raha) (hai|hai kya)
+disasters: (any|is there a|are there) (flood|floods|wildfire|cyclone|volcano) (warning|near|in|threatening) {p}
+quiet: (chup|khamosh|awaz band|shush|quiet|mute) (karo|ho jao|please|now|kar do|raho)
+quiet: (stop|don't|do not) (talking|speaking|reading|the voice) [please|now|]
+showLayer: (show|display|bring up|see) [me|] [the|all|] (ships|planes|quakes|fires|webcams|storms|volcanoes|satellites|cables) [on the map|]
+showLayer: (satellites|ships|planes|cables|fires|cameras) (wali|ki|) (layer|cheezain) (kholo|on karo|dikhao|lagao)
+sea: which (ships|vessels|tankers) (vanished|disappeared|went silent|switched off) [from tracking|near {p}|today|]
+place: (is|are) (my house|our home|my family|my parents|we) (safe|ok|in danger) [in {p}|right now|now|today|]
+place: {pu} میں (سب ٹھیک ہے|حالات کیسے ہیں|خطرہ ہے کیا)
+place: kya (mera ghar|hum|mere ghar wale) (mehfooz|safe|theek) (hai|hain) [{p} mein|]
+unknown: (do|finish|write) my (homework|essay|assignment|thesis) [please|for me|]
+unknown: (write|tell|make) (a|me a) (poem|story|song|joke) about (rain|the sea|my cat|love|winter)
+unknown: mera (homework|assignment|kaam|project) (kar do|likh do|bana do)
+unknown: (hot oil|tea|coffee) recipe
+unknown: how (tall|old|rich) is (the president|this actor|my friend|that player)
+unknown: (play|sing|open) (music|a song|youtube|a game|netflix)
+t_risk: (thinking of|planning on|considering|about) (buying|renting|building) (an apartment|a house|a flat|a plot|land|a shop) (in|near) {p} [any dangers|is it wise|what are the risks|]
+t_risk: (natural dangers|natural hazards|long term risks|dangers) (of|at|in|for) (living in|this address|{p}|a house in {p})
+t_risk: {p} (mein|me) (ghar|zameen|plot|flat|dukan) (lena|lene|kharidna|banana) (chahiye|theek hai|safe hai) (ya nahi|kya|zalzale ke hisab se)
+t_risk: how (likely|often) is (a flood|an earthquake|a cyclone|a disaster) (at|in|for) (my address|{p}|this neighbourhood) (over|in|during) (the next years|the coming decades|my lifetime|50 years)
+t_scam: (got|received|there is) (a text|an sms|a message|an email|a call) (that|saying|claiming) [i won|my account is blocked|my parcel is held|i must pay a fee]
+t_scam: (can i|should i) (trust|open|believe|answer) (this link|this email|this sms|this website|this offer)
+t_scam: (ye|is|yeh) (link|website|message|number) (par|pe|ko|) (click karun|kholun|bharosa karun|sahi hai) [kya|ya nahi|]
+t_scam: (someone|a stranger|the bank|a company) (sent|is asking|asks) me (this link|for my pin|for my password|for an otp|to pay first) [can you check|is it real|]
+t_rumour: (my aunt|my uncle|a friend|someone|the group) (forwarded|shared|told me|posted) that (a cyclone|an earthquake|a flood|a dam break|a war) (will hit|destroyed|is coming to|hit) {p} [is it so|]
+t_rumour: (kya|) (waqai|sach mein|wakai) {p} (mein|me) (dhamaka|zalzala|sailab|hamla|aag) (hua|aya|lagi) hai
+t_rumour: (verify|confirm|fact check|double check) (this news|this claim|what they say|this story|this forward)
+t_outside: should (i|we) (keep|let) (my son|my daughter|the kids|grandma|my asthmatic child) (indoors|inside|go out|play outside) [today|in this smog|]
+t_outside: (subah|sham|shaam|dopahar) ko (walk|jogging|sair) par jana (theek|sahi|mehfooz) (rahega|hai) [sehat ke liye|smog mein|]
+t_outside: (mask|sunscreen|umbrella) (needed|zaroori|pehen kar jaun) [today|aaj|in {p}|]
+t_guide: (hot oil|boiling water|acid|hot tea) (fell|spilled|splashed) on (my arm|my hand|my child|his leg)
+t_guide: (baby|child|bacha|someone) (is|has) (choking|something stuck in the throat|swallowed poison|fainted|drowned|not waking up)
+t_guide: (gas leak|gas ki boo|building collapse|landslide|heat stroke) (what now|kya karna hai|kya karein|help)
+t_guide: (زلزلے|سیلاب|آگ|طوفان) (کے دوران|کے وقت|میں|آئے تو) (کیا کرنا چاہیے|کیا کریں|بچاؤ کیسے کریں)
+t_guide: (how to|how do i) (treat|stop|help with) (a burn|bleeding|a snake bite|a fracture|electric shock|a drowning person)
+t_water: (when|kab) (is the next|to do the next|should the next) (watering|irrigation) (due|for my wheat|for the maize)
+t_water: my (maize|wheat|rice|cotton|vegetables) (looks|is|are) (dry|thirsty|wilting) [should i water|when to irrigate|]
+t_water: (does|do) my (wheat|cotton|rice|garden|orchard|lawn) need (water|irrigation) [this week|today|now|]
+t_water: (kinnow|aam|kela|sabzi|ganne|gandum|makai) (ke bagh|ki fasal|) ko (kitna|kab) (pani|paani) (chahiye|dena hai|lagana hai)
+t_spray: is the wind too (strong|high|fast) (for|to) (spraying|spray) [my field|the crop|today|]
+t_spray: (hawa|barish|mausam) (tez|zyada|theek) hai (spray|dawai) (ho sakta|kar sakte|karein) [hai|hain|] kya
+t_spray: (سپرے|دوائی) (کے لیے|کب|آج) (کون سا وقت|کریں|اچھا وقت|ٹھیک ہے)
+t_cropweather: is there (blight|rust|mildew|frost|fungus) (danger|risk|weather) for (tomatoes|potatoes|wheat|mustard|mangoes) [this month|this week|tonight|]
+t_cropweather: raat ko (kohra|pala|thand) (girega|parega|hogi) to (sarson|aloo|tamatar|gandum) (kharab|barbaad|mar) (hogi|jaye gi|jaye ga)
+t_field: (map|find|show) the (weak|dry|sick|poor|yellow) (spots|parts|patches|areas) (in|of) my (cotton field|field|farm|wheat|crop)
+t_field: (upar se|satellite se|space se) (dekh kar|) batao (fasal|khet|gandum) (kahan|kidhar) (kamzor|kharab|sookhi) hai
+t_field: (میرے|میری) (کھیت|فصل) (کی سیٹلائٹ تصویر|کی صحت|کی حالت) (دکھاؤ|بتاؤ|دیکھنی ہے)
+t_field: (greenness|vegetation|plant health|crop vigour) (map|index|check) (of|for) (my field|my farm|this field)
+t_drought: has it been (drier|wetter) than (usual|normal|average) in {p} [this year|this winter|lately|]
+t_drought: (rainfall|water|rain) (deficit|shortage|surplus|departure) in {p}
+t_drought: how (dry|wet) has this (winter|summer|monsoon|year) been in {p} [compared to other years|]
+t_cattle: are my (cows|buffaloes|goats|animals|chickens) (too hot|suffering|in danger|stressed) [today|tomorrow|in this heat|]
+t_cattle: (milk|doodh) (is going down|kam ho raha hai|yield will drop) (because of the heat|garmi se|tomorrow)
+t_cattle: (murghiyon|bhainson|gaayon|bakriyon|janwaron) (ke liye|ko) (kal|aaj|) garmi (kitni hogi|lag rahi hai|ka khatra)
+t_solar: (units per month|kwh per year|output|savings) (from|of) (5|7|10|15) kw (panels|solar) in {p}
+t_solar: (chhat|roof|ghar) par (panel|panels|solar) (lagaun|lagane|lagwaun) (to|se) (kitna bill bachega|kitni bijli banegi|kitne units)
+t_solar: (سولر|پینل) لگانے (کا فائدہ ہے|سے کتنی بجلی بنے گی|پر کتنے یونٹ) [{pu} میں|]
+t_backup: (lights|power|electricity) (go out|goes out|is cut) (4|6|8|10) hours a day (which|what) (battery|ups|inverter) (should i get|do i need)
+t_backup: (1|2) (fridge|freezer|ac) (2|3|4) (pankhe|fans) chalane ke liye (inverter|battery|ups) [kitni|kaunsi|]
+t_boat: how (rough|calm|high) is the (water|sea|ocean) (off|near|around) {p} [today|tomorrow|]
+t_boat: can (we|i) take the (boat|dinghy|yacht|kayak) out (from|at|near) {p} (tomorrow|tomorrow morning|on friday|today)
+t_boat: (juma|itwar|kal|parson) ko (samandar|samundar) (mein|me|) (shikar|jana|boat) (ke liye|kaisa|mausam)
+t_boat: کیا (مچھلی پکڑنے|کشتی لے کر|کل) سمندر (جا سکتے ہیں|جانا ٹھیک ہے|کیسا ہے)
+t_tsunami: if a magnitude {d} hits (near|off) {p} when do (the waves|waves) reach {p}
+t_tsunami: (will|can|could) (this|that|the) (quake|earthquake) (cause|make|trigger) a (tsunami|big wave) (at|in|for|on) {p}
+t_tsunami: (کیا|) (اس زلزلے|اس زلزلہ) سے (سونامی|بڑی لہر) (آئے گی|آ سکتی ہے)
+t_ships: (is|are) the (port|ports|harbour) (of {p}|in {p}|at {p}) (congested|busy|jammed|backed up)
+t_ships: (who|what|which ships) (is|are) (loitering|drifting|fishing|waiting|anchored) (near|off|around) (the strait|{p}|the coast)
+t_ships: {p} (port|bandargah) par (rush|bheer|line|intezar) hai kya
+t_drone: (is|are) (the wind|conditions|it) (ok|good|safe|fine) for my (mavic|drone|dji|quadcopter|fpv) [at noon|today|now|]
+t_airport: (visibility|fog|wind|weather|clouds) at (the|) {p} airport [now|tonight|]
+t_airport: (dhund|fog|smog|mausam) ki wajah se (flight|flights) (late|cancel) (hogi|hongi) [kya|]
+t_overhead: (loud|low|big) (helicopter|plane|jet) (circling|flying|going) (above|over) (us|me|my house|the city) [what is it|who is it|]
+t_overhead: abhi (upar se|ghar ke upar se) (jo|) (jahaz|plane|helicopter) (gaya|guzra) (wo|woh|) kaunsa (tha|hai)
+t_heatwork: (work rest|break|shift) (schedule|plan|times) for (construction|my) (crew|workers|labourers|team) [in the heat|]
+t_heatwork: (cricket|football|hockey|gym|parade) (practice|match|training) at (2|3|4) pm in this (heat|weather) (ok|safe|allowed)
+t_heatwork: (site|field) par kaam (rokna|band karna) (parega|chahiye) [kya|] (garmi|heat) ki wajah se
+t_window: (looking for|need|find me) a (dry|calm|clear|good) day to (plaster|paint|pour concrete|harvest|wash the car|fix the roof)
+t_window: (kapray|kapre|kaprey|clothes) (kab|when) (dhoun|dhona|to wash|dhulun) [ke sookh jayein|so they dry|]
+t_date: we (marry|get married|have a wedding|travel) on (18|5|22) (december|march|october) in {p} what weather [do we expect|is normal|]
+t_date: (14 august|1 january|25 december|eid) ko {p} (mein|me) (aam tor par|usually|zyada tar) (barish|garmi|sardi) (hoti hai|hota hai)
+t_date: does it (normally|usually|often) (rain|snow) in {p} (in|on|at) (december|christmas|may|the new year|june)
+t_trip: taking the (m-2|m-9|motorway|highway|bus) (to|from) {p} (tonight|tomorrow|at 5 am) [is there smog|any fog|]
+t_trip: {p} se {p} (by road|gaari se|bus se|gari par) (kal|aaj raat|subah) [mausam|raasta|]
+t_country: (do they|does the government|does the uk) (advise against|warn about|say about) (going to|travelling to|visiting) {p}
+t_country: (kya|) {p} (ghoomne|ghumne|safar karne) jana (mehfooz|safe|theek) hai [sarkari advice|]
+t_sites: (monitor|watch|track|check) (these|all our|my) (20|60|100) (schools|shops|factories|offices|clinics|warehouses) [for floods|for danger|]
+t_sites: (hamari|hamare|hamara) (warehouses|dukanon|offices|schools|branchon) mein se (kaun|kaunsa|kitne) (khatre|risk) mein (hai|hain)
+t_evidence: my (roof|wall|crop|car) (blew off|fell|was damaged|flooded) on (27 may|3 july|14 april) (2022|2023|2024) (how strong was the wind|was there a storm|prove it)
+t_evidence: (prove|show|certify) that it (hailed|rained|stormed|flooded) in {p} (last year|in 2023|on 14 april)
+t_people: (number of|how many) (residents|people|inhabitants|souls) in a (5|10|15|20) km (circle|radius) (around|of) {p}
+t_people: (is|yahan|us) (ilaqay|ilaqe|10 km|20 km) (mein|ke daire mein) kitni (abadi|aabadi|population) [hai|]
+t_internet: is {p} (offline|cut off|online|connected) [right now|today|]
+t_internet: (mulk bhar|poore mulk|{p}) (mein|me) net (band|bandh|slow) hai (ya sirf mera|kya|kyun)
+t_tuned: whose (forecast|prediction|weather) should i (believe|trust|use) for {p}
+t_tuned: (kal|aaj) ka (sahi|asli) (temperature|mausam) kaunsa (model|app) (batata|deta) hai
+t_tuned: (compare|rank) (weather models|forecasts|weather apps) (for|in) {p}
+t_signals: (anything|something) (big|new|unusual) (just|) (starting|beginning|happening) (to hit the news|to spread|right now in the media)
+t_signals: abhi abhi (kya|kia) (breaking|taza|nayi khabar|phail) (chal raha|aa rahi|raha) hai
+t_signals: (stories|events|news) (breaking|spreading|growing) (before|faster than) (tv|the big channels|everyone else) [notices|]
+t_shadow: could this (selfie|photo|picture|video) (really|) be from (6 am|noon|evening) in {p} [given the shadows|]
+t_shadow: (is|us) (tasveer|photo|video) ka (waqt|time) (saye|shadow) se (nikalo|batao|check karo)
+t_satellite: (show|see) (the lake|the city|the dam|the glacier|{p}) (five|ten|two) years ago and (today|now)
+t_satellite: {p} [dam|jheel|shehar|] pehle kaisa tha (ab|aur ab) kaisa hai [space se|satellite se|]
+t_satellite: (night lights|city lights|satellite pictures) of {p} (then and now|before the war|before and after|over the years)
+t_prayer: (jumma|friday prayer|fajr|asr|sehri|iftar) (time|times|and qibla) (for|in) {p}
+t_prayer: (aaj|kal) (iftari|sehri|maghrib|fajr) (kitne baje|kis waqt|kab) hai [{p} mein|]
+t_moon: when (does|will|is) (ramadan|eid|muharram|shawwal|hajj) (start|begin|expected|) [next year|this year|in {p}|]
+t_moon: (muharram|shawwal|ramzan|zilhaj|rajab) ka chand (kis din|kab|kya aaj) (dikhega|nazar aayega|hoga)
+t_tonight: is (jupiter|venus|mars|saturn|mercury) (up|visible|bright) tonight
+t_tonight: (aaj raat|kal raat) (tootne wale tare|sitare|planets|milky way) (nazar aayenge|dikhenge|kahan hain)
+t_connect: (push|send|forward|post) (the|these|your|) (warnings|alerts|notifications|alarms) (to|into|on) (our|my|a) (discord|slack|telegram|whatsapp|channel|calendar)
+t_connect: (alerts|warnings|khabrein) ko (telegram|discord|slack|calendar) (group|channel|) (mein|par|pe) (bhejna|lagana|jorna) hai
+t_developer: can (other|my) (programs|apps|scripts|software) (read|use|get) (your|this) (data|incidents|feed)
+t_developer: (website|blog|site) par (lagane|dikhane) (ka|ke liye) (code|widget|iframe) (do|chahiye)
+t_developer: (rss|json|geojson|xml|cap) (feed|output|address|url) (of|for) (incidents|alerts|quakes|events)
+brief: (what is|what's) (the situation|happening|going on) (in the world|around the world|everywhere)
+brief: دنیا (میں کیا ہو رہا ہے|کے حالات بتاؤ|کا خلاصہ دو|کی صورتحال)
+weather: (fog|smog|rain|wind|snow|storm|clouds|frost|heat) (near|in|over|around|at) {p} (tonight|tomorrow night|this evening|this weekend|on friday|now)
+weather: (will there be|any|chance of) (fog|rain|snow|wind|thunder) [near|in|at] {p} (tonight|tomorrow|this week)
+weather: tonight (weather|temperature|rain|fog) (in|near) {p}

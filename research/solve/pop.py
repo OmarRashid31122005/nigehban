@@ -1,0 +1,9 @@
+# People grid: GPWv4 (CIESIN, CC BY 4.0) at 0.1 degree, 2015 UN-adjusted, brought to 2025 with each country's growth (World Bank)
+import pandas as pd, numpy as np, gzip, json
+d=pd.read_csv('../data/g2/oapop/data/gpwv4-2015.csv.gz',keep_default_na=False); d=d[d['size']==.1].copy(); w=pd.read_csv('../data/g2/wbpop/data/population.csv'); w.columns=['n','c','y','v']; W=w.pivot(index='c',columns='y',values='v'); last=W.columns.max(); f=(W[last]/W[2015]); print('to',last,'world factor',round(W.loc['WLD',last]/W.loc['WLD',2015],3))
+d['f']=d.iso_a3.map(f).fillna(W.loc['WLD',last]/W.loc['WLD',2015]); d['p']=d.population*d.f; print('people',d.p.sum()/1e9, 'no factor for', sorted(set(d.iso_a3)-set(f.index))[:20])
+NX,NY,TOP=3600,1400,83.6; r=np.round((TOP-d.lat)*10).astype(int); k=np.round((d.lon+180)*10).astype(int)%NX; ok=(r>=0)&(r<NY); G=np.zeros((NY,NX)); np.add.at(G,(r[ok],k[ok]),d.p[ok]); print('rows used',ok.sum(),G.sum()/1e9)
+q=np.where(G>=1,np.clip(np.round(32*np.log10(G)+1),1,255),0).astype(np.uint8); back=np.where(q>0,10**((q-1)/32.),0); print('coded sum',back.sum()/1e9,'largest cell',G.max()); g=gzip.compress(np.diff(q.astype(np.int16),axis=1,prepend=0).astype(np.uint8).tobytes(),9); g2=gzip.compress(q.tobytes(),9); print('MB',len(g)/1e6,len(g2)/1e6); open('out/people.gz','wb').write(g2); np.save('out/people.npy',back.astype(np.float32))
+# what is a cell's corner? check: centre of mass near Karachi, Lahore
+for nm,la,lo in (('Karachi',24.86,67.01),('Lahore',31.55,74.34),('Paris',48.86,2.35),('Singapore',1.35,103.82)):
+    rr=int(round((TOP-la)*10)); kk=int(round((lo+180)*10)); b=G[rr-4:rr+5,kk-4:kk+5]; y,x=np.mgrid[-4:5,-4:5]; print(nm,round(b.sum()/1e6,2),'M; heaviest cell',np.unravel_index(b.argmax(),b.shape),'mass centre',round(TOP-(rr+(b*y).sum()/b.sum())/10,3),round((kk+(b*x).sum()/b.sum())/10-180,3))

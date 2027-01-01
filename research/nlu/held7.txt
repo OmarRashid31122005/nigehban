@@ -1,0 +1,113 @@
+the landlord in Defence phase 8 swears it never floods, is he right|t_risk
+hum Balakot shift ho rahe hain wahan ki zameen kaisi hai|t_risk
+exposure of my cottage to storms and tremors|t_risk
+some guy on facebook marketplace wants me to pay before I see the car|t_scam
+fbr ki taraf se refund ka sms aya hai|t_scam
+مجھے کروڑوں کی لاٹری کا پیغام آیا ہے|t_scam
+my cousin insists that a meteor hit Multan yesterday|t_rumour
+tiktok pe dekha ke Bandra pul gir gaya|t_rumour
+can we hold the school assembly in the playground tomorrow morning|t_outside
+nani ko dama hai aaj balcony mein baithein|t_outside
+she swallowed bleach|t_guide
+zalzala shuru ho gaya hai kahan chhupun|t_guide
+deep cut from glass on my foot|t_guide
+the okra bed is cracking, is it time to turn on the pump|t_water
+مٹر کی کیاری کو پانی چاہیے کیا|t_water
+wind for crop dusting this afternoon|t_spray
+jari booti ki dawai kal kis waqt dalun|t_spray
+humid nights lately, should I worry about fungus on the vines|t_cropweather
+kal raat ki thand se tamatar bachenge|t_cropweather
+is the east corner of my land less green|t_field
+apni zameen ka naqsha bana kar hariyali dekhni hai|t_field
+the reservoirs are shrinking, has it rained less than it should|t_drought
+Cholistan mein barish hui bhi hai is saal|t_drought
+will my hens stop laying because of tomorrow's heat|t_cattle
+qurbani ke janwar dhoop mein khare hain|t_cattle
+would a small array on the garage cover our fridge and lights all year|t_solar
+bijli ke bill se tang hoon solar ka hisaab lagao|t_solar
+we lose power every evening, what do I need for the tv and two bulbs|t_backup
+dukaan ka freezer raat bhar chalana hai bijli nahi hoti|t_backup
+my father goes out with nets at 4 am tomorrow, will it be calm|t_boat
+aaj sea view par paani kahan tak aayega|t_boat
+time for people in Gwadar to escape a wave from the trench|t_tsunami
+zalzale ke baad samandar peeche hat gaya hai|t_tsunami
+how busy is the anchorage off Fujairah|t_ships
+raat ko Pasni ke samne kaun si boats jaal daal rahi hain|t_ships
+mapping flight over my field at 7 am, ok with the wind|t_drone
+shaadi ki video ke liye drone kal shaam|t_drone
+what is the ceiling and visibility at Skardu|t_airport
+subah ki Islamabad wali flight fog mein phansay gi|t_airport
+there is a very low jet, where is it heading|t_overhead
+raat bhar ek jahaz chakkar laga raha hai sar par|t_overhead
+our bricklayers start at eleven, how often should they stop for shade|t_heatwork
+fauji parade dopahar ko garmi bardasht hogi|t_heatwork
+I need 48 dry hours to seal the driveway|t_window
+gandum ki katai kis din shuru karoon barish se pehle|t_window
+is mid february warm enough for an outdoor nikah in Lahore|t_date
+eid ul adha june mein hai kitni garmi hoti hai Quetta mein|t_date
+we set off for Swat after fajr, will the pass be icy|t_trip
+Sukkur se Multan raat ka safar bus se dhund to nahi|t_trip
+my sister got a scholarship in Lebanon, do officials say go|t_country
+Umrah ke liye jaana mehfooz hai aaj kal|t_country
+go through these hospital addresses and flag the ones near trouble|t_sites
+hamare 30 godown hain sab par ek sath nazar|t_sites
+the insurer says there was no hail on 3 may 2022, can I show them otherwise|t_evidence
+5 july 2022 ko Karachi mein itni barish thi ke gaari doob gayi record chahiye|t_evidence
+if the dam goes, how many live in the 20 km below it|t_people
+is masjid ke aas paas kitne log baste hain|t_people
+nobody in Myanmar answers online, is the country cut|t_internet
+subah se poore shehar mein wifi mobile data dono band|t_internet
+which of the six forecasts has been closest for Quetta|t_tuned
+barish ki peshgoi hamesha galat hoti hai behtar wali do|t_tuned
+is there something brewing that papers have only begun to mention|t_signals
+kis cheez ki khabrein achanak zyada aane lagi hain|t_signals
+the flagpole shade is twice its height, what time is that in Lahore|t_shadow
+is footage ka daava hai subah 8 baje dhoop se jaancho|t_shadow
+what did my street look like from above in 2010|t_satellite
+Karachi ka sahil bees saal mein kitna badla|t_satellite
+how long until I can eat, I am fasting in Oslo|t_prayer
+hotel ke kamre mein qible ka pata karna hai|t_prayer
+will Pakistan see the new moon on friday|t_moon
+bakra eid kis tareekh ko|t_moon
+is it dark and clear enough for photographing the milky way tonight|t_tonight
+aaj saturn dikhega telescope hai mere paas|t_tonight
+ping our ops room chat whenever something turns red|t_connect
+warnings meri outlook calendar mein aayein|t_connect
+I am a programmer, where do I fetch the raw feed|t_developer
+apne news blog par live map chipkana hai|t_developer
+any jolt around Chaman since morning|quakes
+people hurt by the strongest quake today|impact
+a 7.2 under Islamabad, how bad|scenario
+will the shaking continue this week|aftershock
+Lahore ki hawa kitni zehreeli hai|air
+do I need a jacket in Murree tonight|weather
+which volcanoes are active|disasters
+latest reports about Sudan fighting|news
+interference with satellite navigation around the Baltic|gps
+ships switching off their transponders|sea
+can I spot the space station this evening|passes
+how strong is the solar wind|space
+when does the next falcon 9 go up|launches
+price of oil|markets
+which vulnerabilities are under attack|cyber
+how does Pakistan connect to the world under the sea|cables
+capital and currency of Oman|country
+how many km from Karachi to Muscat|distance
+find flight PK 233|find
+move the map to Cairo|goto
+bring back the ships layer|showLayer
+no more planes on the map please|layers
+globe view|mode
+rewind to last night|replay
+keep my mother's house in Multan on watch|addPlace
+let me know if anything over 6.5 hits Japan|addRule
+a brief for the minister on Turkey|report
+rescue number for Punjab|emergency
+teach me how to use you|help
+hi|hello
+what should I name my cat|unknown
+bhai kal match kaun jeeta|unknown
+solve x squared equals nine|unknown
+mujhe neend nahi aati|unknown
+order a pizza|unknown
+who is the richest man|unknown

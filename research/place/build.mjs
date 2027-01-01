@@ -1,0 +1,25 @@
+// builds server/data/names.json from Natural Earth (public domain): Urdu names of cities and countries, plus states, seas, islands, ranges
+import { readFileSync, writeFileSync } from 'node:fs'; import { CITIES, COUNTRIES, fold } from '../../server/geo.js';
+const P = f => JSON.parse(readFileSync('../data/ne/' + f + '.geojson')).features.map(x => ({ g: x.geometry, ...Object.fromEntries(Object.entries(x.properties).map(([k, v]) => [k.toLowerCase(), v])) }));
+export const un = s => (s || '').replace(/[\u200b-\u200f\u064b-\u065f\u0670]/g, '').replace(/ي|ى/g, 'ی').replace(/ك/g, 'ک').replace(/[ةۃه]/g, 'ہ').replace(/أ|إ|ٱ/g, 'ا').replace(/ؤ/g, 'و').replace(/ۓ/g, 'ے').replace(/\(.*?\)/g, '').split(/[،,]/)[0].replace(/^(صوبہ|ریاست|شہر|جزیرہ|ضلع) /, '').replace(/ (شہر|صوبہ|ریاست)$/, '').trim();
+export const key = s => un(s).replace(/ /g, '').replace(/آ/g, 'ا').replace(/ھ/g, 'ہ').replace(/ں/g, 'ن').replace(/ئو/g, 'و').replace(/ئ/g, 'ی').replace(/ء/g, '');
+const D = (a, b, c, d) => Math.hypot((a - c) * 111, (b - d) * 111 * Math.cos(a * Math.PI / 180));
+const ur = new Map(), extra = [], put = (k, v, w) => { if (k.length < 2) return; const o = ur.get(k); if (!o || w > o.w) ur.set(k, { v, w }); };
+const byCc = new Map(); CITIES.forEach((c, i) => { if (!byCc.has(c[1])) byCc.set(c[1], []); byCc.get(c[1]).push(i); });
+let joined = 0, alone = 0;
+for (const p of P('ne_10m_populated_places')) {
+  if (!p.name_ur) continue; const cc = p.iso_a2, lat = p.latitude, lon = p.longitude, names = new Set([p.name, p.name_en, p.nameascii].filter(Boolean).map(fold)); let best = -1, bs = -1;
+  for (const i of byCc.get(cc) || []) { const c = CITIES[i], d = D(lat, lon, c[2], c[3]); if (d > 40) continue; const s = (names.has(fold(c[0])) ? 10 : 0) + (d < 12 ? 1 : 0) + Math.log10(c[4]) / 10; if (s > bs && s > 1) { bs = s; best = i; } }
+  const w = Math.log10(Math.max(1000, best >= 0 ? CITIES[best][4] : p.pop_max)) + (cc === 'PK' ? 1.2 : 0); if (best >= 0) { joined++; put(key(p.name_ur), best, w); } else if (p.pop_max >= 30000 || /capital/i.test(p.featurecla)) { alone++; extra.push([p.name_en || p.name, cc, +lat.toFixed(3), +lon.toFixed(3), p.pop_max]); put(key(p.name_ur), -extra.length, w); }
+}
+const areas = [], seen = new Set(), rep = g => { let best = null, ba = -1; for (const poly of g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []) { const r = poly[0]; let a = 0, x = 0, y = 0; for (let i = 0; i < r.length - 1; i++) { const f = r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1]; a += f; x += (r[i][0] + r[i + 1][0]) * f; y += (r[i][1] + r[i + 1][1]) * f; } a /= 2; if (Math.abs(a) > ba) { ba = Math.abs(a); const xs = r.map(p => p[0]), ys = r.map(p => p[1]); best = { lon: x / 6 / a, lat: y / 6 / a, w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) }; } } return best; };
+const zoomOf = r => Math.max(3, Math.min(10, Math.round(8.3 - Math.log2(Math.max(r.w * 0.8, r.h * 1.2, 0.3)))));
+const CN = new Map(COUNTRIES.map(c => [c.c, c.n])), title = s => s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[ -])\p{L}/gu, x => x.toUpperCase()).replace(/ Of /g, ' of ') : s;
+const area = (name, cc, r, urdu, w, kind) => { const n = title(name.replace(/^(Emirate|Republic|Autonomous Republic) of /, '').replace(/ (Republic|Krai|Oblast|Prefecture|Governorate|Region|Province|Autonomous Region)$/, '')), k = fold(n); if (seen.has(k) || k.length < 3) return; seen.add(k); areas.push([n, cc, +r.lat.toFixed(2), +r.lon.toFixed(2), zoomOf(r), kind]); if (urdu) put(key(urdu), 1e6 + areas.length - 1, w); };
+const A = P('ne_10m_admin_1_states_provinces').sort((a, b) => a.scalerank - b.scalerank || (b.iso_a2 === 'US') - (a.iso_a2 === 'US'));
+for (const a of A) { if (!a.name_en && !a.name || a.scalerank > 7) continue; const r = rep(a.g); if (!r) continue; area(a.name_en || a.name, a.iso_a2, { ...r, lat: a.latitude, lon: a.longitude }, a.name_ur, 5.2 - a.scalerank * .2 + (a.iso_a2 === 'PK' ? 1.2 : 0), 's'); }
+for (const f of ['ne_10m_geography_marine_polys', 'ne_10m_geography_regions_polys']) for (const a of P(f).sort((a, b) => a.scalerank - b.scalerank)) { if (!a.name_en && !a.name || a.scalerank > (f.includes('marine') ? 9 : 5) || a.featurecla === 'Dragons-be-here') continue; const r = rep(a.g); if (r) area(a.name_en || a.name, '', r, a.name_ur, 5 - a.scalerank * .2, f.includes('marine') ? 'w' : 'g'); }
+for (const c of P('ne_50m_admin_0_countries')) if (CN.has(c.iso_a2)) for (const u of [c.name_ur]) put(key(u), c.iso_a2, 9);
+writeFileSync('names_raw.json', JSON.stringify({ ur: [...ur].map(([k, o]) => [k, o.v]), extra, areas }));
+console.log({ joined, alone, urdu: ur.size, areas: areas.length, states: areas.filter(a => a[5] === 's').length }); console.log(areas.filter(a => a[5] !== 's').map(a => a[0]).slice(0, 260).join(', '));
+const pk = CITIES.map((c, i) => [c, i]).filter(([c]) => c[1] === 'PK'), have = new Set([...ur.values()].map(o => o.v)); console.log('PK without Urdu:', pk.filter(([c, i]) => !have.has(i)).map(([c]) => c[0]).join(', '));

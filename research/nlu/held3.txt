@@ -1,0 +1,146 @@
+I want to buy a plot in Clifton, what are the dangers|t_risk
+how likely is a big quake in Islamabad in the next 30 years|t_risk
+Quetta mein ghar banana kitna khatarnak hai|t_risk
+کیا گوادر میں زمین لینا محفوظ ہے|t_risk
+I got an SMS saying my parcel is stuck, is it fake|t_scam
+someone sent me this link can you check it|t_scam
+ye message fraud to nahi|t_scam
+یہ پیغام اصلی ہے یا فراڈ|t_scam
+people on whatsapp say a dam broke near Tarbela, is that right|t_rumour
+fact check this forward for me|t_rumour
+log keh rahe hain aaj raat zalzala aayega, sach hai|t_rumour
+کیا یہ خبر سچی ہے کہ سیلاب آ رہا ہے|t_rumour
+can my kids play outside this afternoon in Lahore|t_outside
+how strong is the uv today in Multan|t_outside
+kya bachon ko bahar khelne dena theek hai|t_outside
+dengue ka khatra hai kya Rawalpindi mein|t_outside
+my father was bitten by a snake what do I do|t_guide
+he is not breathing help|t_guide
+haath jal gaya hai kya karun|t_guide
+زلزلہ آئے تو کیا کرنا چاہیے|t_guide
+does my wheat need water this week|t_water
+how many hours should I run the tubewell for cotton|t_water
+gandum ko agla pani kab lagana hai|t_water
+کپاس کو پانی کب دوں|t_water
+good hours to spray pesticide tomorrow in Sahiwal|t_spray
+is the wind too strong for spraying my field|t_spray
+kapas par dawai kab chirkun|t_spray
+سپرے کے لیے کون سا وقت اچھا ہے|t_spray
+will frost kill my potatoes this week|t_cropweather
+is the weather right for rust in wheat|t_cropweather
+aaloo ki fasal ko pala lagega kya|t_cropweather
+کیا گندم کو کنگی لگنے کا خطرہ ہے|t_cropweather
+show me the health of my field from satellite|t_field
+which part of my farm is weak|t_field
+satellite se meri fasal ki haalat dikhao|t_field
+میرے کھیت کی سیٹلائٹ تصویر دکھاؤ|t_field
+has it been drier than usual in Tharparkar|t_drought
+is there a drought in Balochistan|t_drought
+is saal barish kam hui hai kya Multan mein|t_drought
+کیا تھر میں خشک سالی ہے|t_drought
+are my cows too hot today|t_cattle
+heat stress for buffalo in Okara|t_cattle
+bhainson ko garmi to nahi lag rahi|t_cattle
+گائے کو گرمی سے کیسے بچاؤں|t_cattle
+how many units will 10 kW of panels make in Lahore|t_solar
+is it worth putting solar on my roof|t_solar
+5 kilowatt solar se kitni bijli banegi|t_solar
+سولر لگانے کا فائدہ ہے کراچی میں|t_solar
+what size inverter do I need for 2 fans and a fridge|t_backup
+battery size for 6 hours of load shedding|t_backup
+ups ke liye kitni ampere ki battery chahiye|t_backup
+لوڈ شیڈنگ کے لیے کون سی بیٹری لوں|t_backup
+can we take the boat out from Ibrahim Hyderi tomorrow morning|t_boat
+when is high tide at Karachi|t_boat
+samandar mein lehrein kitni unchi hain|t_boat
+کیا مچھلی پکڑنے سمندر جا سکتے ہیں|t_boat
+would an 8.2 quake off Makran cause a tsunami|t_tsunami
+how long before a tsunami reaches Karachi|t_tsunami
+sunami aane mein kitna waqt lagega|t_tsunami
+کیا اس زلزلے سے سونامی آئے گی|t_tsunami
+how many ships are waiting at Port Qasim|t_ships
+are there fishing boats near Gwadar|t_ships
+bandargah par kitne jahaz khare hain|t_ships
+is the port of Singapore congested|t_ships
+is it ok to fly my drone in Murree now|t_drone
+drone flying conditions this evening|t_drone
+aaj drone urana theek rahega|t_drone
+کیا آج ڈرون اڑا سکتا ہوں|t_drone
+metar for OPLA|t_airport
+will flights be delayed at Islamabad airport because of fog|t_airport
+Lahore airport par dhund hai kya|t_airport
+لاہور ایئرپورٹ کا موسم کیسا ہے|t_airport
+what plane just went over my house|t_overhead
+which aircraft are above Karachi now|t_overhead
+mere ghar ke upar se kaunsa jahaz guzra|t_overhead
+میرے گھر کے اوپر کون سا جہاز ہے|t_overhead
+is it too hot for the labourers in Jacobabad today|t_heatwork
+wbgt for football training in Doha|t_heatwork
+mazdoor kis waqt kaam karein garmi mein|t_heatwork
+work rest schedule for construction crew|t_heatwork
+best day to pour the slab in Faisalabad|t_window
+when can I paint the outside walls|t_window
+chhat ka lenter kab dalun|t_window
+which day is best for a barbecue in the garden|t_window
+chance of rain on 14 February in Lahore for a wedding|t_date
+what is Skardu usually like in early June|t_date
+25 march ko karachi mein mausam aam tor par kaisa hota hai|t_date
+does it normally rain in London on christmas|t_date
+driving from Lahore to Islamabad tonight, any fog on the motorway|t_trip
+how will the road be from Quetta to Karachi|t_trip
+Multan se Lahore gari par jana hai mausam theek hai raste ka|t_trip
+لاہور سے پشاور کا راستہ کیسا ہے|t_trip
+what does the government say about travelling to Turkey|t_country
+travel warning for Lebanon|t_country
+kya Iran ka safar karna mana hai|t_country
+is it safe for tourists to visit Egypt|t_country
+check all my branches for danger|t_sites
+I have 40 suppliers, which ones are affected|t_sites
+meri tamam branches theek hain kya|t_sites
+upload a list of offices and monitor them|t_sites
+how much did it rain in Karachi on 24 August 2022|t_evidence
+I need weather proof for an insurance claim|t_evidence
+us din kitni tez hawa chali thi Lahore mein 12 may ko|t_evidence
+was there hail in Peshawar on 3 april 2024|t_evidence
+how many people live within 30 km of Dadu|t_people
+population of this area|t_people
+is ilaqay mein kitni abadi hai|t_people
+کوئٹہ کے گرد کتنے لوگ رہتے ہیں|t_people
+is the internet down in Pakistan|t_internet
+which countries have an internet shutdown now|t_internet
+net kyun nahi chal raha poore mulk mein band hai kya|t_internet
+کیا پورے ملک میں انٹرنیٹ بند ہے|t_internet
+which weather model is most accurate for Karachi|t_tuned
+how good is the forecast for my city|t_tuned
+sab se sahi mausam ki peshgoi kaunsi hai|t_tuned
+compare ecmwf and gfs for Lahore|t_tuned
+what stories are breaking before the big channels|t_signals
+early warning from the news|t_signals
+kaunsi khabar tezi se phail rahi hai|t_signals
+any developing stories right now|t_signals
+find out when this photo was taken from the shadow|t_shadow
+where was the sun at 4 pm in Kabul|t_shadow
+saye se waqt kaise pata karun|t_shadow
+verify this video with sun position|t_shadow
+compare satellite images before and after the flood|t_satellite
+show how Dubai changed since 2005|t_satellite
+sailab se pehle aur baad ki tasveer|t_satellite
+night lights of Gaza then and now|t_satellite
+what time is maghrib in Karachi|t_prayer
+which direction is qibla from Toronto|t_prayer
+fajr ka waqt kya hai|t_prayer
+لاہور میں نماز کے اوقات|t_prayer
+will the eid moon be visible in Pakistan|t_moon
+when does ramadan start next year|t_moon
+chand kab nazar aayega|t_moon
+کیا کل چاند نظر آئے گا|t_moon
+what can I see in the sky tonight from Skardu|t_tonight
+is there a meteor shower this week|t_tonight
+agla grahan kab hai|t_tonight
+aaj raat kaun se sayyare nazar aayenge|t_tonight
+send alerts to my telegram|t_connect
+connect this to our slack channel|t_connect
+discord par alert kaise aaye|t_connect
+do you have an api|t_developer
+how do I embed this on my website|t_developer
+rss feed of incidents|t_developer

@@ -1,0 +1,1 @@
+import { writeFileSync } from 'node:fs'; import { TARGET } from '../../server/geo.js'; writeFileSync('targets.json', JSON.stringify(TARGET.map(x=>x[0]))); console.log('targets',TARGET.length); process.exit(0)

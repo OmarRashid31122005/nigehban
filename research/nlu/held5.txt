@@ -1,0 +1,120 @@
+we found a flat in Clifton, does the area flood or shake a lot|t_risk
+abbu Bahria Town mein plot le rahe hain, wahan khatra to nahi|t_risk
+is my grandfather's village on a fault line|t_risk
+hbl says my card stops tonight unless I press the link|t_scam
+unknown number is saying my son is arrested send money|t_scam
+ye 8171 wala paigham sahi hai|t_scam
+کیا یہ انعام والا میسج سچا ہے|t_scam
+whatsapp group says Tarbela dam has cracked|t_rumour
+log keh rahe hain aaj raat bara zalzala aayega|t_rumour
+is it a hoax that Mount Etna exploded|t_rumour
+good time for grandma to sit in the garden today|t_outside
+bachon ko school bhejun ya smog zyada hai|t_outside
+do I need a mask in Lahore right now|t_outside
+my friend was bitten by a snake in the field|t_guide
+ghar mein gas ki boo aa rahi hai|t_guide
+someone collapsed and is not responding|t_guide
+سیلاب کا پانی گھر میں آ گیا ہے کیا کریں|t_guide
+cotton sown 1 june how much water this week|t_water
+gandum ko doosra pani kab lagaun|t_water
+مکئی کو آج پانی دوں یا بارش ہوگی|t_water
+best hours to spray tomorrow near Okara|t_spray
+subah spray karun ya shaam ko|t_spray
+will frost hit my potatoes this week|t_cropweather
+gandum ko kungi lagne ka khatra|t_cropweather
+which corner of my farm is doing badly from space|t_field
+satellite se meri fasal ki sehat dikhao|t_field
+is Balochistan in a dry spell|t_drought
+is saal barishein kam hui hain kya|t_drought
+my buffaloes are panting, how bad will the heat get|t_cattle
+garmi se doodh kitna kam hoga|t_cattle
+is 5kw enough to zero my bill in Karachi|t_solar
+das kilowatt ka system kitne unit banata hai|t_solar
+what inverter for two fans, a fridge and wifi during load shedding|t_backup
+6 ghante bijli jati hai kitni bari battery loon|t_backup
+sea state near Pasni for small fishermen|t_boat
+kal lehrein kitni oonchi hongi Karachi mein|t_boat
+when is low tide at Clifton beach|t_boat
+would a Makran quake send a wave to Karachi and how soon|t_tsunami
+سونامی کتنی دیر میں پہنچے گی|t_tsunami
+how many vessels are waiting outside Shanghai|t_ships
+are there fishing boats inside the marine park|t_ships
+can I fly my dji at Fairy Meadows on Sunday|t_drone
+drone urane ke liye hawa kitni hai|t_drone
+decode the taf for heathrow|t_airport
+lahore airport par fog hai flight chalegi|t_airport
+who is flying that low plane over my roof|t_overhead
+mere sar ke upar se kaunsi flight guzri|t_overhead
+how long can my workers dig in this sun before a break|t_heatwork
+dopahar 2 baje football khelna theek hai garmi mein|t_heatwork
+which morning is driest for casting the roof slab|t_window
+barbecue kis din rakhein barish na ho|t_window
+what is the weather like in Istanbul around 10 april in a normal year|t_date
+barat 20 november ko hai Multan mein sardi hogi|t_date
+driving Islamabad to Hunza on Saturday, any trouble on the way|t_trip
+Karachi se Hyderabad gaari se nikal rahe hain mausam kaisa hai raste ka|t_trip
+is it safe to holiday in Egypt this month|t_country
+safar ki sarkari hidayat Iraq ke liye|t_country
+here is a list of our clinics, tell me which are at risk|t_sites
+apni 12 branches par nazar rakhni hai|t_sites
+insurance wants proof of the storm that hit us on 2 may 2024|t_evidence
+us din kitni barish hui thi 26 august 2022 Sukkur|t_evidence
+how many humans live within 30 km of Chernobyl|t_people
+Tharparkar ke 10 km mein kitne log rehte hain|t_people
+did Ethiopia switch off its internet again|t_internet
+poore Sindh mein internet slow kyun hai|t_internet
+which weather app is right most often in Islamabad|t_tuned
+ECMWF vs GFS here|t_tuned
+show me events that are being reported more and more in the last hour|t_signals
+nayi baat kya phail rahi hai media mein|t_signals
+what direction would shadows point at 4 pm in Cairo on 3 march|t_shadow
+is video mein suraj ki jagah se time pata karo|t_shadow
+show how Dubai has grown since 2000 from space|t_satellite
+Lake Urmia before and now|t_satellite
+asr kitne baje hai Lahore mein|t_prayer
+qibla direction from Toronto|t_prayer
+کل سحری کب ختم ہوگی|t_prayer
+ramadan 2027 first day|t_moon
+eid ka chand 29 ko dikhega ya 30 ko|t_moon
+which planets can I see after sunset|t_tonight
+agla chand grahan kab hai|t_tonight
+I want alarms on my telegram|t_connect
+google calendar mein warnings add karni hain|t_connect
+is there a json api for the quakes|t_developer
+put your map on my blog|t_developer
+kal raat ka zalzala kitna bara tha|quakes
+how many could have died in that quake|impact
+agar Quetta mein 7.6 ka zalzala aaye to kitna nuqsan|scenario
+will there be more shaking after today's quake|aftershock
+aqi peshawar|air
+kal barish hogi Karachi mein|weather
+is anything burning near Athens|disasters
+Israel ki taza khabrein|news
+where is satnav being jammed|gps
+tankers near Fujairah|sea
+when does the ISS fly over Quetta|passes
+is there a solar storm coming|space
+SpaceX launch time|launches
+bitcoin price|markets
+newest hacks and vulnerabilities|cyber
+which cable feeds Pakistan's internet|cables
+population and capital of Nepal|country
+Karachi se London kitna door hai|distance
+find ship Ever Given|find
+zoom to Kabul|goto
+turn on webcams|showLayer
+hide planes|layers
+3d view please|mode
+go back 24 hours|replay
+add my office at Blue Area Islamabad|addPlace
+message me when a quake above 5 hits Turkey|addRule
+write me a report on the last day|report
+edhi ka number|emergency
+tum kya kya kar sakte ho|help
+good morning|hello
+how many goals did Messi score|unknown
+ek acha sa sher sunao|unknown
+fix my python code|unknown
+what is the meaning of life|unknown
+mera phone garam ho raha hai|unknown
+book me a hotel in Paris|unknown
