@@ -1,0 +1,7 @@
+// Stand-in for an OpenAI-compatible service, to test the tool loop without a key.
+import http from 'node:http';
+http.createServer((q, s) => { let b = ''; q.on('data', c => b += c); q.on('end', () => { const j = JSON.parse(b), m = j.messages, last = m.at(-1), tools = m.filter(x => x.role === 'tool'); s.setHeader('content-type', 'application/json');
+  const call = (n, a, i) => ({ id: 'c' + i, type: 'function', function: { name: n, arguments: JSON.stringify(a) }, extra_content: { google: { thought_signature: 'sig' + i } } });
+  let r; if (last.role === 'user' && /solar/i.test(last.content)) r = { role: 'assistant', content: null, tool_calls: [call('tool_solar', { place: 'Karachi', kw: 8 }, 1), call('tool_risk', { place: 'Gwadar' }, 2), call('tool_scam', { text: 'You won 50000 rupees, send your PIN' }, 3)] }; else if (last.role === 'user') r = { role: 'assistant', content: null, tool_calls: [call('check_place', { place: 'Karachi' }, 1), call('check_place', { place: 'Quetta' }, 2)] };
+  else { const echoed = m.some(x => x.tool_calls?.[0]?.extra_content?.google?.thought_signature === 'sig1'); r = { role: 'assistant', content: `Compared ${tools.length} places; signature ${echoed ? 'kept' : 'LOST'}; tools offered ${j.tools.length}; ${tools.map(t => { const c = JSON.parse(t.content); return c.status ?? c.text ?? c.error ?? t.content.slice(0, 80); }).join(' vs ')}.` }; }
+  s.end(JSON.stringify({ choices: [{ message: r }] })); }); }).listen(8111);

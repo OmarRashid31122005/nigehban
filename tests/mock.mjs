@@ -1,0 +1,63 @@
+// Offline test double: answers the upstream addresses with SYNTHETIC data in each provider's own format.
+// Used only by `npm test` and `npm run demo-offline`. Nothing here is real.
+import { TOOL_ROUTES, picture } from './mock-tools.mjs';
+const now = Date.now(), H = 3600e3, D = 864e5, iso = t => new Date(t).toISOString();
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const quake = (id, mag, place, ago, lat, lon, depth, x = {}) => ({ id, properties: { mag, place, time: now - ago, url: 'https://earthquake.usgs.gov/earthquakes/eventpage/' + id, tsunami: 0, alert: null, felt: null, type: 'earthquake', ...x }, geometry: { type: 'Point', coordinates: [lon, lat, depth] } });
+export const QUAKES = [quake('t1', 6.8, 'TEST 45 km NNE of Quetta, Pakistan', 5 * H, 30.55, 67.2, 14, { alert: 'orange', felt: 412, types: ',losspager,origin,shakemap,', detail: 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/t1.geojson' }), quake('t2', 7.1, 'TEST south of Java, Indonesia', 30 * H, -9.2, 110.4, 33, { tsunami: 1 }), quake('t3', 5.1, 'TEST Hindu Kush region, Afghanistan', 9 * H, 36.5, 70.9, 190), quake('t4', 4.6, 'TEST 20 km W of Antofagasta, Chile', 2 * H, -23.6, -70.6, 40),
+  ...Array.from({ length: 60 }, (_, i) => quake('r' + i, +(2.5 + -Math.log10(rnd()) * 0.9).toFixed(1), 'TEST region ' + i, rnd() * 7 * D, 30 + rnd() * 1.5, 66.5 + rnd() * 1.4, 10 + rnd() * 20))];
+const catalogue = () => Array.from({ length: 900 }, (_, i) => quake('c' + i, +(3 - Math.log10(rnd())).toFixed(1), 'TEST', rnd() * 3650 * D, 30 + rnd() * 2, 66 + rnd() * 2, 15)).sort((a, b) => a.properties.time - b.properties.time);
+const big = () => { const o = []; for (let i = 0; i < 300; i++) { const T0 = Date.UTC(2023, 5, 5) + i * 4.3 * D, la = -50 + rnd() * 100, lo = -180 + rnd() * 360, m = 6 + -Math.log10(rnd()) * 0.8; if (T0 > now) break; o.push(quake('m' + i, +Math.min(8.5, m).toFixed(1), 'T', now - T0, la, lo, 20)); if (rnd() < 0.45) o.push(quake('n' + i, 5.4, 'T', now - T0 - 2 * D, la + .1, lo, 20)); } return o.sort((a, b) => a.properties.time - b.properties.time); };
+const ac = (hex, flight, lat, lon, x = {}) => ({ hex, type: 'adsb_icao', flight: flight + ' ', r: 'AP-XYZ', t: 'A320', alt_baro: 34000, gs: 440, track: 90, lat, lon, nic: 8, nac_p: 10, seen_pos: 1, dbFlags: 0, ...x });
+const JAM = [33.9, 35.3], far = (a, b) => Math.hypot((a - JAM[0]) * 111, (b - JAM[1]) * 92); // a made-up jammer over the eastern Mediterranean
+const cloud = (la, lo, n) => Array.from({ length: n }, (_, i) => { const h = ((Date.now() - now) / H + i * 0.37) % 1, a = la - 2.2 + (i * 0.618 % 1) * 4.4, b = lo - 2.6 + ((i * 0.414 + h * 0.8) % 1) * 5.2, bad = far(a, b) < 95; return ac(`${Math.round(la) + 90}${Math.round(lo) + 180}${i}`, 'TST' + i, a, b, bad ? { nac_p: 0, nic: 0 } : {}); });
+let calls = 0;
+export const BALTIC = () => { calls++; const t = Date.now(), f = (mmsi, la, lo, sog, cog, ts, x = {}) => ({ mmsi, type: 'Feature', geometry: { type: 'Point', coordinates: [lo, la] }, properties: { mmsi, sog, cog, navStat: 0, heading: Math.round(cog), timestampExternal: ts, ...x } }); return { type: 'FeatureCollection', features: Array.from({ length: 120 }, (_, i) => f(230000000 + i, 59.4 + (i % 12) * 0.05, 22 + Math.floor(i / 12) * 0.12 + calls * 0.002, 9 + i % 5, 85, t - i * 100)) }; };
+const L1 = (n, d) => n + d; const cs = s => s + [...s.slice(0, 68)].reduce((a, c) => a + (c === '-' ? 1 : +c || 0), 0) % 10;
+const day = (() => { const d = new Date(); return (d.getUTCFullYear() % 100) * 1000 + (d - Date.UTC(d.getUTCFullYear(), 0, 0)) / D; })().toFixed(8).padStart(14, '0');
+const TLE = [['ISS (ZARYA)', 25544, 51.64, 200, 15.5], ['HST', 20580, 28.47, 80, 15.2], ['CSS (TIANHE)', 48274, 41.47, 120, 15.6]].map(([n, id, inc, ra, mm]) => `${n}\n${cs(`1 ${id}U 98067A   ${day}  .00016717  00000-0  30000-3 0  999`)}\n${cs(`2 ${id} ${inc.toFixed(4).padStart(8)} ${ra.toFixed(4).padStart(8)} 0005000  90.0000 270.0000 ${mm.toFixed(8)}40000`)}`).join('\n');
+const rss = l => `<rss><channel>${l.map(([t, s, a]) => `<item><title>${t} - ${s}</title><link>https://example.org/${encodeURIComponent(t)}</link><pubDate>${new Date(now - a).toUTCString()}</pubDate><source url="https://${s.toLowerCase().replace(/\W/g, '')}.example">${s}</source></item>`).join('')}</channel></rss>`;
+const ROUTES = [
+  ...TOOL_ROUTES,
+  [/earthquake.usgs.gov\/earthquakes\/feed.*\/(all|[\d.]+|significant)_(\w+)/, (u, m) => ({ features: QUAKES.filter(q => q.properties.mag >= (parseFloat(m[1]) || 0) && now - q.properties.time < { hour: H, day: D, week: 7 * D }[m[2]]) })],
+  [/fdsnws\/event/, u => ({ features: !u.searchParams.has('latitude') ? big() : catalogue() })],
+  [/detail\/t1.geojson/, () => ({ properties: { products: { losspager: [{ properties: { alertlevel: 'orange', maxmmi: '7.4' }, contents: { 'json/exposures.json': { url: 'https://earthquake.usgs.gov/product/losspager/t1/us/1/json/exposures.json' }, 'json/cities.json': { url: 'https://earthquake.usgs.gov/product/losspager/t1/us/1/json/cities.json' } } }] } } })],
+  [/losspager.*exposures/, () => ({ population_exposure: { mmi: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], aggregated_exposure: [0, 0, 5200000, 3100000, 910000, 402000, 118000, 0, 0, 0] } })],
+  [/losspager.*cities/, () => [{ ccode: 'PK', iscap: false, lat: 30.58, lon: 66.99, name: 'Pishin', pop: 24239, mmi: 7.1, on_map: 1 }, { ccode: 'PK', iscap: false, lat: 30.18, lon: 67.0, name: 'Quetta', pop: 733675, mmi: 6.4, on_map: 1 }]],
+  [/geteventlist\/MAP/, () => ({ features: [['TC', 1, 'TEST CYCLONE-26', 'red', 'Pakistan, India', 22.4, 65.2, 'Wind 185 km/h'], ['FL', 2, 'TEST flood', 'orange', 'Bangladesh', 24.1, 90.2, 'Magnitude 6.9'], ['VO', 3, 'TEST volcano', 'green', 'Italy', 37.7, 15, 'ash']].map(([t, i, n, l, c, la, lo, s]) => ({ geometry: { type: 'Point', coordinates: [lo, la] }, properties: { eventtype: t, eventid: i, name: n, alertlevel: l[0].toUpperCase() + l.slice(1), country: c, fromdate: iso(now - 2 * D), todate: iso(now), severitydata: { severitytext: s }, url: { report: 'https://www.gdacs.org' } } })) })],
+  [/eonet/, () => ({ events: [{ id: 'E1', title: 'TEST Wildfire', categories: [{ id: 'wildfires', title: 'Wildfires' }], geometry: [{ type: 'Point', coordinates: [150, -33], date: iso(now - D) }], sources: [{ id: 'IRWIN', url: 'https://example.org' }] }] })],
+  [/v2\/point\/([-\d.]+)\/([-\d.]+)/, (u, m) => { const [a, b] = [+m[1], +m[2]]; return { ac: [...cloud(a, b, 70), ac('760c01', 'PIA301', a + 0.3, b + 0.3)] }; }],
+  [/v2\/mil/, () => ({ ac: [ac('ae1234', 'RCH123', 30, 40, { dbFlags: 1, t: 'C17' }), ac('ae7700', 'TEST77', 50, 10, { squawk: '7700', dbFlags: 1 })] })],
+  [/opensky/, () => ({ time: now / 1000 | 0, states: [['4b1801', 'SWR1 ', 'Switzerland', 0, 0, 8, 47, 10000, false, 230, 90, 0, null, 10000, null]] })],
+  [/digitraffic.*locations/, () => BALTIC()], [/digitraffic.*vessels/, () => Array.from({ length: 120 }, (_, i) => ({ mmsi: 230000000 + i, name: 'TEST SHIP ' + i, shipType: 70 + i % 15, destination: 'TEST' }))],
+  [/openwaters/, u => { const [s, w, n, e] = u.searchParams.get('bbox').split(',').map(Number); return { features: Array.from({ length: 40 }, (_, i) => ({ geometry: { coordinates: [w + (e - w) * rnd(), s + (n - s) * rnd()] }, properties: { mmsi: 463000000 + i, name: 'TEST VESSEL ' + i, sog: 8, cog: 200, type: 70 + i % 20, seen: iso(now - 60000) } })) }; }],
+  [/celestrak/, () => TLE],
+  [/cable-geo/, () => ({ features: [['africa-1', 'Africa-1', [[66.9, 24.8], [60, 22], [50, 13]]], ['peace-cable', 'PEACE Cable', [[66.95, 24.82], [58, 17], [44, 12]]], ['test-java', 'TEST Java cable', [[105, -9], [111, -9.4], [116, -9]]]].map(([id, name, c]) => ({ properties: { id, name, color: '#3fa9ff' }, geometry: { coordinates: [c] } })) })],
+  [/landing-point/, () => ({ features: [{ properties: { name: 'Karachi, Pakistan' }, geometry: { coordinates: [66.95, 24.82] } }] })],
+  [/rainviewer/, () => ({ host: 'https://tilecache.rainviewer.com', radar: { past: [{ time: now / 1000 | 0, path: '/x' }], nowcast: [] } })],
+  [/air-quality/, () => ({ current: { us_aqi: 168, pm2_5: 84, pm10: 140 } })], [/flood-api/, () => ({ daily: { river_discharge: [...Array(60).fill(120), 150, 260, 540, 500, 300, 200, 150] } })],
+  [/open-meteo.*current=wind/, u => u.searchParams.get('latitude').split(',').map((a, i) => ({ latitude: +a, longitude: +u.searchParams.get('longitude').split(',')[i], current: { wind_speed_10m: 20, wind_direction_10m: 230, wind_gusts_10m: 30, temperature_2m: 24 } }))],
+  [/open-meteo/, () => ({ timezone: 'Asia/Karachi', current: { temperature_2m: 24.4, apparent_temperature: 25, relative_humidity_2m: 52, weather_code: 1, wind_speed_10m: 14, wind_direction_10m: 230, pressure_msl: 1014, cloud_cover: 12, precipitation: 0 }, daily: { time: [0, 1, 2, 3, 4].map(i => iso(now + i * D).slice(0, 10)), weather_code: [1, 2, 61, 1, 0], temperature_2m_max: [27, 26, 25, 26, 27], temperature_2m_min: [14, 14, 15, 13, 13], precipitation_sum: [0, 0, 24, 0, 0], wind_speed_10m_max: [20, 22, 48, 18, 15] } })],
+  [/gdeltproject/, () => { throw new Error('test: GDELT down'); }],
+  [/news.google/, () => rss([['TEST Strong earthquake shakes Pakistan, buildings damaged', 'Test Daily', 4 * H], ['TEST Tsunami watch lifted after Indonesia quake', 'Test Wire', 28 * H], ['TEST Cyclone nears Pakistan coast', 'Test Daily', 3 * H], ['TEST &lt;img src=x onerror=alert(1)&gt; Markets calm', 'Evil "Site"', 2 * H]])],
+  [/feodotracker/, () => [{ ip_address: '192.0.2.10', port: 443, malware: 'TestBot', status: 'online', as_name: 'TEST AS', country: 'DE', first_seen: '2026-12-01', last_online: '2026-12-22' }]],
+  [/cisa.gov/, () => ({ vulnerabilities: [{ cveID: 'CVE-2026-0001', vendorProject: 'Test', product: 'Router', vulnerabilityName: 'RCE', dateAdded: '2026-12-20', dueDate: '2027-01-10', knownRansomwareCampaignUse: 'Known' }] })],
+  [/coingecko/, () => ({ bitcoin: { usd: 101234, usd_24h_change: 1.2 } })], [/er-api/, () => ({ rates: { PKR: 281.5, EUR: 0.92, GBP: 0.78 }, time_last_update_utc: 'test' })],
+  [/finance.yahoo.*chart\/([^?]+)/, (u, m) => ({ chart: { result: [{ meta: { regularMarketPrice: decodeURIComponent(m[1]) === 'GC=F' ? 4100 : 5000, chartPreviousClose: 4990, regularMarketTime: now / 1000 | 0 } }] } })],
+  [/planetary-k/, () => [['time_tag', 'Kp'], ...Array.from({ length: 10 }, (_, i) => [iso(now - (9 - i) * 3 * H).slice(0, 19).replace('T', ' '), 2 + i * 0.3])]], [/noaa-scales/, () => ({ 0: { R: { Scale: '0' }, S: { Scale: '0' }, G: { Scale: '0' } } })],
+  [/people-in-space/, () => ({ people: [{ name: 'Test Astronaut', iss: true }] })], [/thespacedevs/, () => ({ results: [{ name: 'TEST Falcon 9', net: iso(now + 2 * D), status: { abbrev: 'Go' }, launch_service_provider: { name: 'Test' }, pad: { name: 'P', latitude: '28.5', longitude: '-80.6', location: { name: 'FL' } }, mission: { description: 'Test' } }] })],
+  [/photon/, u => ({ features: [{ geometry: { coordinates: [67.09, 24.92] }, properties: { name: u.searchParams.get('q'), country: 'Testland', type: 'district' } }] })],
+  [/opensanctions/, () => 'type,caption,imo,risk,countries,flag,mmsi,id,url,datasets,aliases\nVESSEL,"TEST, LISTED",1234567,sanction,ru,ru,230000005,x,y,z,a\nVESSEL,INSPECTED ONLY,1234568,mare.detained,pa,pa,230000006,x,y,z,a\n'],
+  [/ip-api/, () => ({ status: 'success', country: 'Pakistan', regionName: 'Sindh', city: 'Karachi', lat: 24.9, lon: 67, isp: 'Test ISP', query: '192.0.2.1' })], [/ntfy.sh/, () => ({ id: 'ok' })],
+];
+export const sent = [];
+const real = globalThis.fetch;
+globalThis.fetch = async (url, o) => {
+  const u = new URL(url); if (['localhost', '127.0.0.1'].includes(u.hostname)) return real(url, o);
+  if (process.env.MOCK_DOWN && new RegExp(process.env.MOCK_DOWN).test(u.href)) throw new Error('test: source down');
+  if (/ntfy/.test(u.href)) sent.push(JSON.parse(o.body));
+  if (/gibs\.earthdata/.test(u.href)) { const d = u.href.match(/default\/([\d-]+)/)[1]; return /DayNightBand\/default.*Level8|At_Sensor.*Level7/.test(u.href) ? new Response('bad', { status: 400 }) : /MODIS_Terra/.test(u.href) ? new Response('x', d > '2026-11-30' ? { status: 404 } : { status: 200, headers: { 'content-type': 'image/jpeg' } }) : d < '2018-01-05' ? new Response('', { status: 404 }) : new Response('x', { status: 200, headers: { 'content-type': 'image/png' } }); }
+  if (/sentinel-cogs/.test(u.href)) return picture(u, o?.headers);
+  for (const [re, fn] of ROUTES) { const m = u.href.match(re); if (m) { const b = fn(u, m); return new Response(typeof b === 'string' ? b : JSON.stringify(b), { status: 200 }); } }
+  throw new Error('test: no route for ' + u.href.slice(0, 90));
+};
