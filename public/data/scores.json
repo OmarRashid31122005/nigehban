@@ -1,0 +1,273 @@
+{
+"updated": "2026-12-26",
+"rows": [
+{
+"task": "Scam messages",
+"what": "320 tricky messages collected by other people, used once",
+"old": null,
+"new": "84% found, 20% false alarms",
+"unit": "",
+"better": "text",
+"method": "A small model trained on 78,600 real messages, eleven warning signs, and the daily scam-site list",
+"also": "At the level “very likely”: 47% found, 3.4% false alarms. Everyday chats: under 1% false alarms. That is why the answer has three levels.",
+"group": "The Solve tools"
+},
+{
+"task": "Scam links",
+"what": "118,000 links whose domains it had never seen",
+"old": null,
+"new": "77% found at 1% false alarms",
+"unit": "",
+"better": "text",
+"method": "The way the address is built: brand names in the wrong place, cheap endings, digits, length",
+"also": "Of the phishing links published on the day of the test, 73% were found by the look of the address alone.",
+"group": "The Solve tools"
+},
+{
+"task": "Tsunami arrival time",
+"what": "Typical error for waves 1 to 3 hours away, on the half of 3,411 recorded arrivals not used for setting it (lower is better)",
+"old": 32,
+"new": 15,
+"oldName": "simple method",
+"unit": "min",
+"better": "low",
+"method": "The wave travels with the depth of the sea, solved on a grid of the sea floor. Simple method: straight line at one speed",
+"also": "First hour: 11 minutes, the same as the simple method. Deep-ocean gauges: 6.5 minutes, against 22.",
+"group": "The Solve tools"
+},
+{
+"task": "Tsunami or not?",
+"what": "1,237 later sea quakes with waves of half a metre or more: expected against real",
+"old": null,
+"new": "21 expected, 26 happened",
+"unit": "",
+"better": "text",
+"method": "Size, depth, sea around it and distance to deep water",
+"also": "Landslides and volcanoes can make waves without a large quake; no formula sees those.",
+"group": "The Solve tools"
+},
+{
+"task": "Strong shaking in the coming years",
+"what": "Error for 4,442 cities over 2013 to 2023, not seen while choosing the method (log score, lower is better)",
+"old": 0.449,
+"new": 0.273,
+"oldName": "same chance everywhere",
+"unit": "",
+"better": "low",
+"method": "Every main shock since 1900 counts for its surroundings, near ones more",
+"also": "It was somewhat too high in that test (859 cities expected, 736 happened) and was adjusted afterwards. Long-quiet faults are its weak point: use the building code map for construction.",
+"group": "The Solve tools"
+},
+{
+"task": "Cyclone chance",
+"what": "Error for 3,771 cities over the following years, four periods (log score, lower is better)",
+"old": 0.306,
+"new": 0.237,
+"oldName": "counting storms within 100 km",
+"unit": "",
+"better": "low",
+"method": "Counts 4,098 storms since 1980 in a wider circle and scales down",
+"also": "Expected against happened: 1.04 to 1.06.",
+"group": "The Solve tools"
+},
+{
+"task": "Is this ship fishing?",
+"what": "Ships it had never seen, labelled by experts for Global Fishing Watch",
+"old": null,
+"new": "85% of fishing found, 3% of cargo ships flagged",
+"unit": "",
+"better": "text",
+"method": "Sixty small decision trees over three hours of speed and turns",
+"also": "Slow speed alone flags many ships that only wait.",
+"group": "The Solve tools"
+},
+{
+"task": "Solar output",
+"what": "Eleven real roofs in Melbourne that were not used for setting it, one year",
+"old": null,
+"new": "9 of 11 within 3%",
+"unit": "",
+"better": "text",
+"method": "Sun position, light on the tilted panel, heat of the panel, inverter limit, 22% losses",
+"also": "The other two gave 16% and 28% less than computed: shade, dirt or faults happen. The losses were set on eleven other roofs; three more with clearly wrong records were left out. Weather from a model adds its own error.",
+"group": "The Solve tools"
+},
+{
+"task": "People in an area",
+"what": "People under very strong shaking in the Türkiye earthquake of 2023",
+"old": null,
+"new": "9.8 million, official estimate 9.0 million",
+"unit": "",
+"better": "text",
+"method": "A world grid of people in 11 km cells, brought to 2025",
+"also": "The old city list gave 4.9 million.",
+"group": "The Solve tools"
+},
+{
+"task": "Assistant, new tools",
+"what": "113 sentences in roundabout words, in three languages, used once",
+"old": null,
+"new": "65% right at once, 83% with one tap",
+"unit": "",
+"better": "text",
+"method": "Rules and model vote; when unsure it offers buttons",
+"also": "A wrong action: 11%. The rest: it says that it is not sure. Afterwards these sentences were added to its training.",
+"group": "The Solve tools"
+},
+{
+"task": "Aftershock forecasts",
+"what": "Error on 758 large earthquakes of 2017 to 2023 it had never seen (lower is better)",
+"old": 0.218,
+"new": 0.176,
+"unit": "Brier",
+"better": "low",
+"method": "Size, depth, what this area usually does, and the aftershocks seen so far",
+"also": "When it said about 79%, it happened 78% of the time.",
+"group": "Watching the world"
+},
+{
+"task": "Quakes inside an older sequence",
+"what": "Error on 875 unseen earthquakes (lower is better)",
+"old": 0.401,
+"new": 0.171,
+"unit": "Brier",
+"better": "low",
+"method": "Adds what is left of the earlier, larger sequence",
+"also": "The old model said 19% on average; it happened 59% of the time.",
+"group": "Watching the world"
+},
+{
+"task": "Will a quake be deadly?",
+"what": "Events with 10+ deaths among 14,630 unseen quakes of 2012 to 2020: expected against real",
+"old": null,
+"new": "50 expected, 56 happened",
+"unit": "",
+"better": "text",
+"method": "Size, shaking in cities, people, and how weak buildings are (USGS PAGER rates)",
+"also": "Version 2.0 only ranked quakes; it could not give a chance.",
+"group": "Watching the world"
+},
+{
+"task": "Silent ships",
+"what": "False alarms per day, on real Danish ship tracks with simulated receivers (lower is better)",
+"old": 28.7,
+"new": 1.1,
+"unit": "a day",
+"better": "low",
+"method": "If it were still transmitting, how likely is this silence?",
+"also": "Switch-offs found: 89%, before 85%.",
+"group": "Watching the world"
+},
+{
+"task": "GPS jamming: false alarms",
+"what": "Quiet hours with a false alarm when 8% of aircraft have faulty equipment, simulated on real Swiss traffic (lower is better)",
+"old": 28,
+"new": 0,
+"unit": "%",
+"better": "low",
+"method": "Compares each aircraft with its own record elsewhere",
+"also": "No false alarm in 1,500 quiet hours.",
+"group": "Watching the world"
+},
+{
+"task": "GPS jamming: where?",
+"what": "Distance from the real jammer, simulated (lower is better)",
+"old": 45,
+"new": 11,
+"unit": "km",
+"better": "low",
+"method": "Scans circles of six sizes instead of fixed squares",
+"also": "",
+"group": "Watching the world"
+},
+{
+"task": "Aircraft on the map",
+"what": "Position error 15 seconds after an update, 235 real flights (lower is better)",
+"old": 1955,
+"new": 159,
+"unit": "m",
+"better": "low",
+"method": "Moves each aircraft along its speed, heading and turn",
+"also": "",
+"group": "Watching the world"
+},
+{
+"task": "Assistant understands you",
+"what": "Right action on 135 new sentences in English, Roman Urdu and Urdu (higher is better)",
+"old": 56,
+"new": 92,
+"unit": "%",
+"better": "high",
+"method": "Rules plus a small language model that runs on this device",
+"also": "Run once, after that model was finished. The sentences were written by the developer side, not by real users. With the 37 new tools to choose from as well, the same sentences give 96%.",
+"group": "Watching the world"
+},
+{
+"task": "Urdu questions by other people",
+"what": "Right action on 345 weather, news and money questions from Amazon's MASSIVE set (higher is better)",
+"old": 49,
+"new": 89,
+"unit": "%",
+"better": "high",
+"method": "Same model",
+"also": "English: 86%, before 68%.",
+"group": "Watching the world"
+},
+{
+"task": "Roman Urdu or English?",
+"what": "Real Roman Urdu comments recognised as Roman Urdu, 3,549 unseen (higher is better)",
+"old": 35,
+"new": 99.5,
+"unit": "%",
+"better": "high",
+"method": "A small model over words and letter groups, instead of a list of marker words",
+"also": "English recognised as English: 99.9%. So the answer now comes in your language.",
+"group": "Watching the world"
+},
+{
+"task": "Words mistaken for a town",
+"what": "3,730 unseen Roman Urdu comments in which a plain word was read as a small town (lower is better)",
+"old": 11.4,
+"new": 2.4,
+"unit": "%",
+"better": "low",
+"method": "Weighs the size of the place, how ordinary the word is, and how the sentence points to it",
+"also": "“Taza khabrein” no longer means the town of Taza.",
+"group": "Watching the world"
+},
+{
+"task": "Places in Urdu",
+"what": "216 unseen Urdu requests by other people that mention a place: located (higher is better)",
+"old": 62,
+"new": 78,
+"unit": "%",
+"better": "high",
+"method": "Urdu names of 9,300 places, with states, seas and mountains",
+"also": "Most of the rest name a shop or a house.",
+"group": "Watching the world"
+},
+{
+"task": "Misspelled cities",
+"what": "Random one-letter slips in big-city names that are still found (higher is better)",
+"old": 0,
+"new": 98,
+"unit": "%",
+"better": "high",
+"method": "Spelling distance, and a list of ordinary words that must never become a city",
+"also": "",
+"group": "Watching the world"
+}
+],
+"tried": [
+"Slow speed alone as a sign of fishing: it also flags every ship that waits or drifts.",
+"A finer sea grid for tsunami times: four times slower and no better.",
+"Boosting and random forest for the chance of a tsunami: no better than a formula with five numbers.",
+"A trained model for sorting news: 0.76 against 0.74 for word rules, so the rules stay.",
+"A weather code or official-looking score for “safe place”: every danger is shown with its own chance instead, because one number hides too much.",
+"Random forest, gradient boosting and logistic regression for aftershocks: no better than the formula, and they cannot explain themselves.",
+"Epidemic (ETAS-type) aftershock model: no gain over updating with the aftershocks seen.",
+"Shaking formula with a simulated fault rupture: worse match with observed shaking.",
+"Sound-based matching of city names: found 58%, plain edit distance 98%.",
+"Newer test for an unusually active month: the old one was already right (1.6% false alarms at the 1% level), so it stays."
+]
+}
